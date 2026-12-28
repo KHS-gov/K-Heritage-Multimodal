@@ -1,0 +1,99 @@
+{
+ "data_id": "CDG_TXT_000002_C129",
+ "heritage_id": "H-CDG-HUIJEONGDANG",
+ "data_type": "text",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "희정당",
+  "세": "희정당 설명문"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>희정당>희정당 설명문",
+ "consistency_score": 98,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "",
+ "modality": "text",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-18T12:45:18Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 95
+ },
+ "source_doc": "CDG_TXT_000002.hwp",
+ "source_doc_id": "CDG_TXT_000002",
+ "chunk_level": "문단",
+ "content": "울거미와 문살의 형태와 치수를 살펴보면 울거미는 각재로 면중간에 쌍사가 되어 있으며 단면치수는 65x45mm내외이며 문살은 외부면 중앙은 안쪽으로 쇠시리 곡원으로 면을 깎았으며 그 크기는 19x12mm내외이다. 안쪽은 창호지로 마감 되어있다.\n\n⑥유리 미서기 문",
+ "language": "ko",
+ "entities": [
+  {
+   "type": "건축부재",
+   "name": "울거미",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "type": "건축부재",
+   "name": "문살",
+   "start": 5,
+   "end": 7
+  },
+  {
+   "type": "건축부재",
+   "name": "창호지",
+   "start": 122,
+   "end": 125
+  }
+ ],
+ "entity_relations": [],
+ "topic_class": "건축적 특징",
+ "topic_tags": [
+  "창호",
+  "울거미",
+  "문살"
+ ],
+ "summaries": {
+  "core": "울거미는 단면 65x45mm 내외, 문살은 19x12mm 내외이며 안쪽은 창호지로 마감되어 있다.",
+  "short": "희정당 창호의 울거미는 각재로 면중간에 쌍사를 두었고 단면은 65x45mm 내외이다. 문살은 외부면 중앙을 안쪽으로 쇠시리 곡원으로 깎았으며 크기는 19x12mm 내외이고, 안쪽은 창호지로 마감했다.",
+  "detailed": "울거미는 각재로 면중간에 쌍사가 되어 있으며 단면치수는 65x45mm 내외이다. 문살은 외부면 중앙을 안쪽으로 쇠시리 곡원으로 면을 깎았고 그 크기는 19x12mm 내외이며, 안쪽은 창호지로 마감되어 있다.",
+  "easy": "창호의 틀인 울거미는 네모난 나무로 만들었고 가운데에 두 줄 무늬(쌍사)가 있어요. 문살은 겉면 가운데를 둥글게 깎았고 안쪽은 창호지로 발랐어요.",
+  "educational": "울거미는 단면 65x45mm 내외의 각재로 쌍사를 두고, 문살은 쇠시리 곡원으로 깎아 19x12mm 내외라는 실측값을 알 수 있어요. 안쪽을 창호지로 마감했다는 점도 기억해 두세요."
+ },
+ "keywords": [
+  "울거미",
+  "문살",
+  "쇠시리",
+  "창호지"
+ ],
+ "doc_meta": {
+  "parser": "simple_chunker",
+  "source": "CDG_TXT_000002.hwp",
+  "junk_chunks_skipped": 147,
+  "source_doc": "CDG_TXT_000002.hwp",
+  "chunk_id": "C129",
+  "doc_start_char": 63844,
+  "doc_end_char": 63990,
+  "chunk_total": 36
+ },
+ "material_class": "유산지식"
+}

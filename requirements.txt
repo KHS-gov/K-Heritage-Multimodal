@@ -1,0 +1,13 @@
+numpy
+pillow
+pandas
+matplotlib
+opencv-python<4.13
+torch
+torchvision
+transformers
+sentence-transformers
+jinja2>=3.1
+datasets
+huggingface_hub
+requests

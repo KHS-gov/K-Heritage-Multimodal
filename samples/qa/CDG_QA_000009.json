@@ -1,0 +1,73 @@
+{
+ "data_id": "CDG_QA_000009",
+ "heritage_id": "H-CDG-CHANGDEOKGUNG",
+ "data_type": "qa",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "창덕궁",
+  "세": "창덕궁 QA"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>창덕궁>창덕궁 QA",
+ "consistency_score": 100,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "",
+ "modality": "",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-21T01:05:23Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 100
+ },
+ "question": "창덕궁은 일제강점기 시기에 어떤 방식으로 그 잔존현황을 파악할 수 있었나?",
+ "question_type": "역사해설형",
+ "answer_type": "추출",
+ "answer_format": "단답",
+ "answer": "『조선고적도보』에 수록된 창덕궁 배치도를 통해 1920년대 전후의 전각과 담장의 잔존현황을 파악할 수 있었다.",
+ "evidence": [
+  {
+   "doc_id": "CDG_TXT_000018_C22",
+   "doc_title": "CDG_TXT_000018.hwp",
+   "start_char": 0,
+   "end_char": 111,
+   "text": "일제강점기에 편찬한 『조선고적도보』에 수록된 창덕궁 배치도에는 원래 창덕궁의 전각이 회색으로 표기되고 당시 남아있던 전각이 검게 표시되어 1920년대 전후의 전각과 담장의 잔존현황을 파악할 수 있다.",
+   "score": 0.875
+  }
+ ],
+ "evidence_text_id": [
+  "CDG_TXT_000018_C22"
+ ],
+ "evidence_sentence": "일제강점기에 편찬한 『조선고적도보』에 수록된 창덕궁 배치도에는 원래 창덕궁의 전각이 회색으로 표기되고 당시 남아있던 전각이 검게 표시되어 1920년대 전후의 전각과 담장의 잔존현황을 파악할 수 있다.",
+ "factuality_verified": true,
+ "related_qa_ids": [],
+ "metadata": {
+  "palace": "창덕궁",
+  "building": "창덕궁",
+  "category": "건축",
+  "difficulty": "중",
+  "user_type": "일반관람객",
+  "language": "ko"
+ },
+ "material_class": "유산지식"
+}

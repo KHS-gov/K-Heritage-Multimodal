@@ -1,0 +1,129 @@
+{
+ "data_id": "CDG_TXT_000002_C121",
+ "heritage_id": "H-CDG-HUIJEONGDANG",
+ "data_type": "text",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "희정당",
+  "세": "희정당 설명문"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>희정당>희정당 설명문",
+ "consistency_score": 100,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "",
+ "modality": "text",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-18T12:45:18Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 100
+ },
+ "source_doc": "CDG_TXT_000002.hwp",
+ "source_doc_id": "CDG_TXT_000002",
+ "chunk_level": "문단",
+ "content": "문얼굴은 건물의 입면을 구성하는 가장 기본적이고 중요한 요소이다. 건물의 용도 및 시대적 배경등 여러 가지 요소를 문얼굴을 통한 입면의 시각적 효과를 통해서 말해주고 있다.\n희정당의 문얼굴은 권위건축에서 흔히 보여지듯 대칭성과 반복성을 가지고 있다. 건물 어칸을 중심으로 양쪽으로 같은크기, 같은종류의 창호로 구성되어있고 그용도 또한 같다. 경복궁 강녕전을 이건후 내부일부 창호는 실용도 따라 변형 되어진 것으로 보인다.\n\n2)문짝",
+ "language": "ko",
+ "entities": [
+  {
+   "type": "건축부재",
+   "name": "문얼굴",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "type": "유산명",
+   "name": "희정당",
+   "start": 97,
+   "end": 100
+  },
+  {
+   "type": "궁궐명",
+   "name": "경복궁",
+   "start": 191,
+   "end": 194
+  },
+  {
+   "type": "유산명",
+   "name": "강녕전",
+   "start": 195,
+   "end": 198
+  }
+ ],
+ "entity_relations": [
+  {
+   "subject": "문얼굴",
+   "predicate": "부분임",
+   "object": "희정당",
+   "crm": "P46i",
+   "evidence": {
+    "start": 97,
+    "end": 106,
+    "text": "희정당의 문얼굴은"
+   }
+  },
+  {
+   "subject": "강녕전",
+   "predicate": "위치함",
+   "object": "경복궁",
+   "crm": "P53",
+   "evidence": {
+    "start": 191,
+    "end": 198,
+    "text": "경복궁 강녕전"
+   }
+  }
+ ],
+ "topic_class": "건축적 특징",
+ "topic_tags": [
+  "문얼굴",
+  "창호",
+  "대칭"
+ ],
+ "summaries": {
+  "core": "희정당의 문얼굴은 권위건축처럼 대칭성과 반복성을 가지며, 경복궁 강녕전을 이건한 뒤 내부 일부 창호가 용도에 따라 변형된 것으로 보인다.",
+  "short": "희정당의 문얼굴은 건물 어칸을 중심으로 양쪽에 같은 크기, 같은 종류의 창호를 둔 대칭적이고 반복적인 구성이다. 경복궁 강녕전을 이건한 뒤 내부 일부 창호는 용도에 따라 변형된 것으로 보인다.",
+  "detailed": "문얼굴은 건물의 입면을 구성하는 가장 기본적이고 중요한 요소로, 건물의 용도와 시대적 배경을 입면의 시각적 효과로 보여 준다. 희정당의 문얼굴은 권위건축에서 흔히 보듯 대칭성과 반복성을 가지며, 어칸을 중심으로 양쪽에 같은 크기와 종류의 창호가 같은 용도로 놓여 있다. 경복궁 강녕전을 이건한 뒤 내부 일부 창호는 쓰임에 따라 변형된 것으로 보인다.",
+  "easy": "문얼굴은 건물 앞면을 이루는 문과 창의 모습이에요. 희정당은 가운데 칸을 중심으로 양쪽에 똑같은 크기와 종류의 창호가 놓여 있어요. 경복궁 강녕전을 옮겨 온 뒤 안쪽 창호 몇 개는 쓰임에 맞게 바뀐 것 같아요.",
+  "educational": "문얼굴은 건물의 용도와 시대적 배경을 보여 주는 입면의 기본 요소라는 점을 배울 수 있어요. 희정당의 문얼굴은 권위건축처럼 대칭성과 반복성이 있고, 강녕전을 이건한 뒤 일부 창호가 변형된 것으로 보인다는 점을 기억해 두세요."
+ },
+ "keywords": [
+  "문얼굴",
+  "희정당",
+  "창호",
+  "강녕전",
+  "대칭성"
+ ],
+ "doc_meta": {
+  "parser": "simple_chunker",
+  "source": "CDG_TXT_000002.hwp",
+  "junk_chunks_skipped": 147,
+  "source_doc": "CDG_TXT_000002.hwp",
+  "chunk_id": "C121",
+  "doc_start_char": 60689,
+  "doc_end_char": 60930,
+  "chunk_total": 36
+ },
+ "material_class": "유산지식"
+}

@@ -1,0 +1,92 @@
+{
+ "data_id": "CDG_IMG_002059",
+ "heritage_id": "H-CDG-CHANGDEOKGUNG",
+ "data_type": "image",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "창덕궁",
+  "세": "창덕궁 전경"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>창덕궁>창덕궁 전경",
+ "consistency_score": 77,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-07T02:34:26Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 30,
+  "cross": 100,
+  "fact": 60
+ },
+ "file_name": "CDG_IMG_002059.jpg",
+ "file_format": "jpg",
+ "width": 1500,
+ "height": 1000,
+ "title": "창덕궁",
+ "description": "전경 시점에서 관덕정과 주변 단풍나무를 담아, 자연과 건축물이 조화를 이루는 정원 풍경을 보여준다.",
+ "image_caption": "창덕궁 후원 애련지를 바라본 모습으로, 네모난 연못 둘레를 장대석 석축이 두르고 연못가에 돌기둥 위에 선 작은 정자가 있다. 둘레에 붉고 노란 단풍 든 나무들이 우거져 있다.",
+ "tags": [
+  "정원",
+  "전각"
+ ],
+ "objects": [
+  {
+   "class": "정원",
+   "bbox": [
+    0,
+    634,
+    713,
+    117
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:ed0`2hl000002N2N2N2M101O0O100O101O01O00000000000O10000000O1000000000000000000000000001O00000000000000000000O1O1N2O11O1N2O001OO100O100N20000000000000000000000000000001O00000O2O0000O100O100O00100000000O010000000000000000000000000O11O00000000000000O0100000001O000000O100000000000000000000000O01001N100000000N2N2K5N101O10O100O1000010O1O2N2N1O1O1O0000000000000O1000000000O1000001O000000000000O10000000000000000000000000O10000000000000000000000000000O100000000000000000O100000000000000000000000000000O101O000000001O00000000O100000000O10000001N101O0000O1O1O10000O1000000000O100000000O100O0M4M4K4H8M3L4L4L5K4L4F;J6BSl`1g0ZS_N;D:K5K5I8N1O1O001O1000000000000000000000000000000O1000000O100000O100000000000O1000000000O10000000000000000000O10000000000000000000000000000000000000O1000000000000000O1000O10000000O100000O1O100O1N2N2O00100O100001O0000001O1O2N2N001O00000000000000000000O101O000O100O10000O10000O1O1O1O1N110O10000O1O10000O1000000O1000000000000O100000O1000O2O000000000000000000O10O1000001O00000O100O1000000O1000000O10O01000O1O11O000000000000000000000000000000000000O010001O00000000000O101O00O1000O1000000000000O100000000O1000001O00000O100O100O100O100lN[ROd0fm0\\OZROc0gm0\\OZROd0gm0ZO[ROd0fm0[O[ROe0em0ZO\\ROe0em0ZO\\ROf0em0YO[ROf0gm0YOYROg0hm0YOVROg0lm0XOTROh0mm081O1000000O0100000O1000001N100O100O100O100O1O1O1K6K4O001O100O0100O1000000000000000000000000010O0O1000001O0000000000000O101O00000000001O0000001O001O00000000000000001O00002M`mog0"
+   },
+   "confidence": 1.0
+  },
+  {
+   "class": "전각",
+   "bbox": [
+    670,
+    411,
+    265,
+    237
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:[i^d02Po08L3M3N1O1O1O1O1N200O1O10000O100000000000000000001N1000001O000O2O0000001N100000000O10001O000O1000000O101O000O1000000mSOnNoi0S1oUOROni0o0PVOTOni0l0QVOVOni0j0RVOWOli0k0SVOVOli0j0TVOXOji0i0UVOXOii0j0VVOWOii0i0VVOYOii0h0VVOYOhi0j0VVOXOWO[Oci0_1SWO>dh0F^VOZNK0NT2di0U3O000O0100O0010O010000XM]VOIei0NeVOO\\i0OhVOUOSj0i0TVOPOmi0P1UVOnNli0R1TVOnNli0Q1UVOoNji0R1VVOnNji0R1UVOoNji0Q1WVOoNii0Q1WVOoNhi0R1XVOnNhi0R1YVOmNgi0S1YVOmNfi0T1ZVOlNfi0S1[VOmNdi0T1\\VOlNdi0T1\\VOlNdi0T1\\VOlNdi0T1\\VOlNci0U1]VOkNci0U1]VOkNci0U1]VOkNbi0U1_VOkNai0U1_VOkN`i0V1`VOkN_i0U1aVOkN^i0V1bVOjN^i0V1bVOjN]i0W1cVOiN\\i0X1dVOhN[i0Y1eVOgNYi0\\1fVOdNWi0_1iVOaNUi0a1kVO_NSi0c1mVO]NRi0d1nVO\\NQi0e1oVO[Noh0h1PWOXNoh0i1QWOWNnh0j1QWOWNmh0l1RWOTNkh0P2SWOSNdh0a2lVOcNhg0f4K4M3N100O1O1O12N2N3L<E5mLoWOeNUh0j0YXOSOlg0h0WXOVOmg0f0TXOXOog0g0QXOTOVh0i0lWOTOYh0i0gWO`NSi0]1mVO`NYi0\\1hVOdN[i0Y1eVOgN]i0W1cVOhN_i0W1aVOiN_i0W1aVOiN`i0V1`VOjNai0U1_VOkNai0U1_VOkNai0U1_VOkNbi0T1^VOlNbi0T1^VOlNbi0T1^VOlNbi0T1^VOlNci0S1]VOmNci0S1]VOmNci0S1]VOmNci0S1]VOmNdi0R1\\VOnNdi0R1\\VOnNdi0R1\\VOnNdi0R1\\VOnNei0Q1[VOoNei0Q1[VOoNei0Q1[VOoNfi0P1ZVOPOfi0P1ZVOPOfi0Q1YVOoNgi0Q1YVOoNhi0P1XVOPOhi0P1XVOPOhi0Q1VVOPOki0o0UVOQOki0P1TVOPOli0Q1SVOoNni0Q1QVOoNoi0S1nUOnNRj0T30O101O00001O000O101eM\\UOaNDo0Qk0;SVOAmi0=YVO^Ohi0a0ZVO^Ogi0`0ZVO_Ogi0a0YVO]Oii0b0YVO\\Ohi0d0XVOZOki0d0VVO[Oki0e0UVOZOli0f0TVOYOmi0g0TVOVOni0j0RVOTOQj0j0RVOnNTj0R1Q2O2O00000O10001N1000001N10000O2O000O101O000O1000000O101O0O10000O10000O1000000O10000O2O001N101O001O1N2O001N2O1N3N2MhXWa0"
+   },
+   "confidence": 0.734
+  }
+ ],
+ "object_count": 2,
+ "heritage_name": "창덕궁",
+ "modality": "image",
+ "file_path": "CDG_창덕궁/image/CDG_창덕궁/CDG_IMG_002059.jpg",
+ "copyright_type": "공공저작물",
+ "heritage_description": {
+  "text": "창덕궁은 1405년(태종 5)에 창건한 조선왕조의 궁궐이다. 처음에는 법궁인 경복궁에 이어 이궁(離宮, 법궁 외에 별도로 지은 궁궐)으로 창건했지만, 이후 역대 왕들이 주로 창덕궁에 거주하면서 실질적인 법궁의 역할을 하였다. 1592년(선조 25)에 임진왜란으로 경복궁, 창덕궁, 창경궁이 소실되자 제일 먼저 1610년(광해군 2)에 중건되었고, 1867년(고종 4) 경복궁이 중건될 때까지 270여 년 동안 법궁으로 사용되었다. 창경궁과 함께 동궐(東闕)이라 불렀으며, 조선 후기에 들어 옥류천, 규장각, 주합루, 연경당, 낙선재 등의 건물이 조성되면서 창덕궁의 영역은 점차 넓어지게 되었다. 창덕궁은 크게 국왕의 즉위식 등 큰 행사를 치렀던 정전(인정전)과 국왕이 신하들과 정사를 돌보던 편전(선정전), 왕과 왕비의 생활공간인 내전(희정당, 대조전 등), 그리고 휴식공간인 후원(부용지, 애련지 등)으로 나누어진다. 후원은 자연경관을 살려 울창한 숲과 연못, 크고 작은 정자들이 마련되었다. 창덕궁은 경복궁과 다르게 건물이 일직선으로 배치된 인위적인 구조를 따르지 않고 주변 산세 지형과 조화를 이루도록 자연스럽게 건축하여 가장 한국적인 궁궐이라는 평가를 받는다. 왕가의 생활에 편리하면서도 친근감을 주는 창덕궁의 공간 구성은 경희궁이나 경운궁 등 다른 궁궐의 건축에도 영향을 주었다. 비정형적 조형미를 간직한 동아시아의 대표적인 궁궐 건축물로 자연환경과의 완벽한 조화와 배치가 탁월하다는 문화유산적 가치를 인정받아 1997년 12월 6일 유네스코 세계유산에 등재되었다.",
+  "source_org": "국가유산청",
+  "source_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=13&ccbaAsno=0001220000000&ccbaCtcd=11",
+  "license": "공공누리 제1유형(출처표시)",
+  "provider": "국가유산청 국가유산 검색 공개 API"
+ }
+}

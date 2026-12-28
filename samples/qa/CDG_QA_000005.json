@@ -1,0 +1,81 @@
+{
+ "data_id": "CDG_QA_000005",
+ "heritage_id": "H-CDG-CHANGDEOKGUNG",
+ "data_type": "qa",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "창덕궁",
+  "세": "창덕궁 QA"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>창덕궁>창덕궁 QA",
+ "consistency_score": 76,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "",
+ "modality": "",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-21T01:04:21Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 40
+ },
+ "question": "창덕궁 희정당은 어떤 경위로 지금의 모습을 갖추게 되었는가?",
+ "question_type": "역사해설형",
+ "answer_type": "요약",
+ "answer_format": "서술",
+ "answer": "희정당은 경복궁 강녕전 재목을 이용하여 재건되었는데, 규모가 대폭 확장되고 건물 앞쪽에 없던 행각과 부속 건물이 첨가되는 등 전통적인 궁궐 건물에서 벗어난 모습이 되었다.",
+ "evidence": [
+  {
+   "doc_id": "CDG_TXT_000018_C21",
+   "doc_title": "CDG_TXT_000018.hwp",
+   "start_char": 100,
+   "end_char": 116,
+   "text": "희정당은 규모가 대폭 확장되고",
+   "score": 0.2
+  },
+  {
+   "doc_id": "CDG_TXT_000018_C21",
+   "doc_title": "CDG_TXT_000018.hwp",
+   "start_char": 351,
+   "end_char": 379,
+   "text": "희정당은 경복궁 강녕전 재목을 이용하여 재건되었으나",
+   "score": 0.32
+  }
+ ],
+ "evidence_text_id": [
+  "CDG_TXT_000018_C21"
+ ],
+ "evidence_sentence": "희정당은 규모가 대폭 확장되고",
+ "factuality_verified": true,
+ "related_qa_ids": [],
+ "metadata": {
+  "palace": "창덕궁",
+  "building": "창덕궁",
+  "category": "건축",
+  "difficulty": "중",
+  "user_type": "일반관람객",
+  "language": "ko"
+ },
+ "material_class": "수리기록"
+}

@@ -1,0 +1,73 @@
+{
+ "data_id": "CDG_QA_000002",
+ "heritage_id": "H-CDG-HUIJEONGDANG",
+ "data_type": "qa",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "희정당",
+  "세": "희정당 QA"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>희정당>희정당 QA",
+ "consistency_score": 98,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "",
+ "modality": "",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-21T01:04:18Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 95
+ },
+ "question": "창덕궁 희정당의 건물형태는 언제까지 거슬러 올라가 추정이 가능한가?",
+ "question_type": "기본정보형",
+ "answer_type": "추출",
+ "answer_format": "단답",
+ "answer": "창덕궁 희정당의 건물형태는 17세기경까지 거슬러 올라가 추정이 가능하다.",
+ "evidence": [
+  {
+   "doc_id": "CDG_TXT_000002_C35",
+   "doc_title": "CDG_TXT_000002.hwp",
+   "start_char": 180,
+   "end_char": 218,
+   "text": "희정당의 건물형태는 17세기경까지 거슬러 올라가 그 추정이 가능하다.",
+   "score": 0.846
+  }
+ ],
+ "evidence_text_id": [
+  "CDG_TXT_000002_C35"
+ ],
+ "evidence_sentence": "희정당의 건물형태는 17세기경까지 거슬러 올라가 그 추정이 가능하다.",
+ "factuality_verified": true,
+ "related_qa_ids": [],
+ "metadata": {
+  "palace": "창덕궁",
+  "building": "희정당",
+  "category": "건축",
+  "difficulty": "중",
+  "user_type": "일반관람객",
+  "language": "ko"
+ },
+ "material_class": "유산지식"
+}

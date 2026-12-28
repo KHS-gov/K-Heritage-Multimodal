@@ -1,0 +1,2303 @@
+{
+ "data_id": "CDG_IMG_001896",
+ "heritage_id": "H-CDG-CHANGDEOKGUNG",
+ "data_type": "image",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "창덕궁",
+  "세": "창덕궁 전경"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>창덕궁>창덕궁 전경",
+ "consistency_score": 93,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-07T02:23:55Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 30,
+  "cross": 100,
+  "fact": 100
+ },
+ "file_name": "CDG_IMG_001896.jpg",
+ "file_format": "jpg",
+ "width": 1500,
+ "height": 1000,
+ "title": "창덕궁",
+ "description": "전경에서 촬영한 창덕궁 건춘문, 흐린 날씨에 자연광이 부드럽게 비추며, 주변 벽돌담과 나무가 배경으로 보인다.",
+ "image_caption": "창덕궁 돈화문을 월대 앞에서 정면으로 바라본 모습으로, 2층 지붕의 처마마다 단청이 칠해져 있고 위층 처마 밑 가운데에 '敦化門' 현판이 걸려 있다. 문 아래로 장대석 기단이 놓여 있고, 양옆으로 사고석 담장이 이어지고 왼쪽 담장 너머로 기와지붕이 보이며, 앞쪽으로 넓은 마당과 월대 가장자리 장대석이 보인다.",
+ "tags": [
+  "궁문",
+  "현판",
+  "문양",
+  "한자",
+  "전각"
+ ],
+ "objects": [
+  {
+   "class": "궁문",
+   "bbox": [
+    175,
+    191,
+    1129,
+    456
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:hW[51Vo04M2M3N1N2O1N2N2O0O2O000O2O001O0O2O1N2M3M3L3N3N2M3O1O001O1O1O100O010O100O1O010O1O1O2OO01O1O2O0O2N0dLVN[YOj1bf0[N[YOf1df0[N[YOf1cf0\\N\\YOd1df0]N[YOd1df0]N[YOd1cf0^N]YOb1bf0^N^YOc1`f0_N_YOb1_f0_NaYOa1^f0aNaYO`1^f0`NbYOa1]f0`NcYO`1[f0aNeYO`1Zf0`NfYO`1Yf0bNfYO_1Xf0cNgYO^1Vf0dNkYO\\1oe0jNPZOW1le0mNSZOT1ke0oNTZOQ1je0QOUZOP1ie0ROWZOm0ie0SOWZOn0he0SOWZOn0he0SOWZOm0ie0SOWZOn0ge0TOXZOl0ie0TOWZOl0he0UOWZOl0he0VOVZOk0ie0VOVZOj0ke0VOTZOk0ke0VOTZOk0ke0VOTZOk0ke0VOTZOj0le0WOTZOi0le0WOSZOj0le0WOSZOi0me0XORZOi0me0WOSZOj0le0WOSZOj0me0VORZOk0me0VORZOk0me0VOSZOi0ne0VORZOk0me0VORZOj0ne0WOQZOj0ne0WOQZOj0ne0WOQZOi0Pf0WOoYOj0Pf0WOoYOj0Pf0WOoYOj0Qf0VOnYOj0Rf0WOmYOj0Rf0WOmYOi0Sf0XOmYOh0Sf0XOlYOh0Tf0YOkYOh0Tf0YOkYOg0Uf0ZOkYOf0Tf0[OkYOe0Uf0\\OkYOd0Uf0\\OjYOd0Vf0\\OjYOe0Uf0\\OkYOc0Uf0^OjYOc0Uf0^OjYOc0Vf0\\OjYOd0Vf0]OiYOd0Vf0]OiYOc0Wf0^OiYOb0Wf0^OhYOb0Xf0_OgYOb0Xf0^OhYOc0Wf0^OhYOb0Xf0_OgYOb0Xf0^OiYOa0Wf0@hYOa0Wf0@iYO?Xf0AgYO`0Xf0@hYO`0Xf0AgYO`0Xf0BfYO>Zf0CeYO>Zf0CeYO=\\f0BdYO?[f0BdYO>\\f0CcYO=]f0DbYO=]f0DbYO<^f0EaYO<^f0EaYO<^f0EaYO;`f0E`YO;_f0EaYO;_f0F`YO:_f0H_YO:`f0F`YO:`f0G_YO9af0H^YO8bf0I]YO8bf0I]YO7cf0J]YO6bf0J^YO6bf0K]YO6bf0K]YO5df0K[YO5ef0K[YO5ef0LZYO4ff0MYYO3gf0NXYO3gf0NXYO2hf0OWYO1if00VYO1if0OWYO1if00VYO0jf02TYOOkf02UYOMkf04TYOLlf05SYOLQ4jLl=Z3S^OL_3`MZ>f2U^OK[2eL]Ma1Qb0P2V^OLT2kNe?Z1V^OMY1bLbN`2na0Q1W^ONQ1Kg`08W^OOj0Oo`03V^O2IVLNN:o3ia0LU^Om4ka0TKU^Ok4ka0UKU^Ok4ka0VKT^Oj4la0WKS^Oi4ma0XKR^Oh4oa0XKP^Oh4Pb0YKo]Og4Qb0ZKo]Oe4Qb0[Kn]Of4Rb0]Kk]Od4Tb0X4O2O0000000001O00O1000001O0000O100000O1000001O000000000000000O2O00000000000001O01O000000000O10000000O100000000000000000000000O1000000000O1000000000000000O10000000001O000O10000000000O10000000000O10000000000000O10O1000001O000O2O0000000O2O00000O100000O10O100000000O1000000O2O0000000O101O00000O100O1O100O10000L5O000001N101O0001O0JSBQ_Om=n`0UBP_Ol=Pa0TBP_Ol=Pa0UBo^Ok=Qa0600007I2N0000001O00001O0000001O0000000000001O00000000O1001O00001O000000000000001O00000000000000001O0000000000000000001O00000000000000000000001O000000000000000000000000001O0000000000000000000O101O0000000000000000000000000000001O0000000000000O10000001O000000000010O000000000000000000000000000000000000000000001O00000000000000000000001O000000000000000000000000000000000000000000000000000000000000000000000000000O1000000000000001O0000000000000000000000001O0000000O1000000000000000000000000000000000000000000000000000000000000000000000000000O01000000000000000000000000000000000O0100000000000000001O000000000O01000000000000000001O001O001O0O1000000000000000000000000000000O10000000000000000000000O10000000000000000000000000000000O100001O0O100000000O100000000000000000000O1000001O0000000O100000000000000000000000000O1000000O1000000001N10O10000O1M4O0O10000000000001O000000000O101O2N1O001O001O1O00001N10000000001O000000001O000000001O00000O101O0000000O10001O0000000000001O0000001O0000001O0000000001O0001O000000000000000000001O00000000000000000000000000001O00000001O000000001O0000000001O00000000000000000000000000000000000000000O100000000000000000000O2O000000000000001N1000000O1O100N2010O1O0000RGl]Oi4Sb0TKP^Ol4Pb0SKQ^Om4oa0RKR^OO2h0la0XOT^OLa0>[a0EU^OKY1Ja`0;U^OJ`1F\\`0?U^OIP2YOk?m0V^OHk2bLSMT1OkNna0f3V^OGi3UMa>S3g]OGUg09kXOGUg08lXOHTg07mXOISg06nXOJQg05QYOKof04RYOLof02RYONnf01SYOOmf0OUYO0lf0OUYO1kf0NVYO2jf0MWYO3if0LXYO4hf0KYYO5gf0JZYO6ff0I[YO7ef0I[YO7df0I]YO6df0I]YO7bf0I_YO7af0H`YO8`f0H`YO7af0H`YO8`f0GaYO8`f0GaYO9_f0FbYO:]f0GcYO8^f0GcYO9]f0FdYO9]f0FcYO;]f0DdYO;]f0DdYO<\\f0CeYO=[f0BfYO=[f0BeYO?[f0@fYO?[f0AeYO?[f0@fYO?[f0AfYO>Zf0AgYO>Yf0BhYO>Xf0AiYO>Xf0AiYO?Wf0@jYO?Wf0@jYO`0Vf0@iYOa0Wf0^OjYOa0Wf0^OjYOb0Vf0^OjYOa0Wf0^OjYOa0Vf0^OlYOb0Tf0^OlYOa0Uf0^OlYOb0Tf0]OlYOc0Uf0\\OlYOd0Tf0[OmYOd0Sf0]OlYOd0Tf0[OmYOd0Tf0[OmYOe0Rf0[OoYOd0Rf0[OnYOf0Rf0YOoYOf0Qf0ZOPZOe0Qf0ZOPZOf0Pf0YOQZOf0Pf0YOQZOg0ne0YORZOg0oe0XORZOg0oe0XORZOh0ne0WOSZOh0ne0XORZOh0ne0WOSZOh0ne0WOSZOi0me0VOTZOi0le0WOTZOj0le0UOUZOj0le0UOUZOk0ke0TOUZOl0ke0UOUZOj0le0UOUZOj0le0TOUZOm0ke0ROVZOm0ke0SOUZOm0ke0ROVZOm0je0SOVZOm0ke0ROVZOm0ke0ROVZOm0je0TOVZOk0ke0TOVZOl0je0SOWZOl0je0SOWZOl0je0SOWZOl0je0SOWZOm0ie0SOWZOl0ie0TOWZOm0ie0QOYZOn0he0QOXZOo0he0QOYZOo0ge0POZZOo0ge0POYZOP1he0oNYZOP1he0POXZOP1he0oNYZOP1he0oNYZOP1he0oNYZOQ1ie0lNXZOS1je0kNWZOT1me0hNTZOW1Pf0eNQZOZ1Rf0dNnYO\\1Sf0bNnYO]1Tf0aNlYO_1Uf0aNkYO^1Wf0`NjYO_1Wf0`NjYO_1Xf0`NhYO_1Zf0_NgYO`1Zf0`NgYO^1[f0`NfYO_1\\f0`NdYO`1\\f0_NdYOa1]f0^NcYOb1_f0\\NbYOb1`f0]N`YOc1af0\\N`YOc1bf0ZN`YOe1Rj0O1O001O1O1O1O001O1O1O001O1O001O1O001O1O2O1N2N2N2N3N4K2N1O2N1O2O0O2N100O2O0O1O2N1O1O1N3N2MPRo5"
+   },
+   "confidence": 0.945
+  },
+  {
+   "class": "현판",
+   "bbox": [
+    690,
+    291,
+    94,
+    43
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:VTRe0232bn0b0J8J4M2N0000000000001O0000001O000O10000000000O1000000001O0O1000O2O000O100000000000000O1000000000000O100000000000O2O000000000000000000001O001O0O1000001O000000001O000000000000001N1O3L7J7\\O\\QOOWlke0"
+   },
+   "confidence": 1.0,
+   "ocr": {
+    "text": "敦化門",
+    "reading": "돈화문",
+    "raw_text": "敦化門",
+    "confidence": 1.0
+   }
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    690,
+    291,
+    94,
+    43
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:VTRe0232bn0b0J8J4M2N00mNjRO4Vm0LjRO4Vm0LjRO4Vm0LjRO4Vm0LjRO4Vm0LjRO5Um0KkRO5Um0KkRO5Um0KkRO5Um0KkRO6Tm0JlRO6Tm0JlRO6Sm0KmRO5Sm0KmRO5Sm0KmRO5Sm0KmRO5Sm0KmRO5Sm0KmRO5Rm0LnRO4Rm0LnRO4Rm0LnRO4Rm0LnRO4Rm0LnRO4Sm0KmRO5Sm0KmRO4Tm0LlRO4Tm0LlRO4Sm0MmRO4Rm0LnRO4Rm0LnRO4Qm0MoRO3Qm0MoRO3Qm0MoRO3Qm0MoRO3Qm0MoRO3Qm0MoRO3Qm0MoRO3Qm0MoRO3Pm0NPSO2Pm0NPSO2Pm0NPSO2Pm0NPSO2Pm0NPSO2Pm0NPSO2Pm0NPSO2ol0OQSO1ol0OQSO1ol0OQSO1ol0OQSO1ol0OQSO1ol0OQSO1ol0OQSO0Qm0OoRO1Qm0OoRO1Qm0OoRO1Qm0OoRO1Qm0OoRO1Qm0OoRO1Qm0OoRO1Qm0OoRO1Qm0OoRO1Qm0OoRO1Qm0OoRO1Rm0NnRO2Rm0NnRO2Sm0MmRO3Sm0MmRO2Tm0NlRO2Tm0NlRO2Tm0NlRO2Um0MkRO3Um0MkRO3Um0MkRO3Um0MkRO3Um0MkRO3Vm0LjRO4Vm0LjRO4Vm0LjRO4Vm0LjRO4Vm0LjRO4Vm0LjRO4Vm0LjRO4Vm0o01N1O3L7J7\\O\\QOOWlke0"
+   },
+   "confidence": 1.0
+  },
+  {
+   "class": "한자",
+   "bbox": [
+    750,
+    299,
+    25,
+    26
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:lflf0h0_n02O00000000000000000000000000000000000000000001NmfSf0"
+   },
+   "confidence": 1.0,
+   "ocr": {
+    "text": "敦",
+    "reading": "돈",
+    "raw_text": "敦",
+    "confidence": 1.0
+   }
+  },
+  {
+   "class": "한자",
+   "bbox": [
+    722,
+    299,
+    24,
+    26
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:m[Qf0f0`n03O1O0000000000000000000000000000000000000000OVQPg0"
+   },
+   "confidence": 1.0,
+   "ocr": {
+    "text": "化",
+    "reading": "화",
+    "raw_text": "化",
+    "confidence": 1.0
+   }
+  },
+  {
+   "class": "한자",
+   "bbox": [
+    699,
+    299,
+    21,
+    26
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:SmZe0i0_n01O000000000000000000000000000000000001Ne]ig0"
+   },
+   "confidence": 1.0,
+   "ocr": {
+    "text": "門",
+    "reading": "문",
+    "raw_text": "門",
+    "confidence": 1.0
+   }
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    568,
+    354,
+    18,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:WQ[a09nn02N2N2N101O0O1000000001O0O2N101M4MZWlk0"
+   },
+   "confidence": 0.73
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    778,
+    358,
+    18,
+    17
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:kShg07on04M2N2O1N1000000000000001N1O2O1M4MfT_e0"
+   },
+   "confidence": 0.723
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    727,
+    356,
+    18,
+    19
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:RZVf07on04M2N2O1N10001N1001O0O101O0O2N2N2N`nPg0"
+   },
+   "confidence": 0.723
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    611,
+    355,
+    19,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:SQeb02So06K4M2O1N100O2O00000000O2O0O2O1N2M4KZXaj0"
+   },
+   "confidence": 0.719
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    677,
+    356,
+    19,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:c_ed05Qo04L3N2O1N2O0O1000000001O0O101N2N3L5Jgi`h0"
+   },
+   "confidence": 0.715
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    523,
+    353,
+    18,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:RSo?2So06K4M2N1O2O000O1001O00000O2O0O2M4LdUXm0"
+   },
+   "confidence": 0.711
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    936,
+    356,
+    18,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Y]bl06Po04M3M2O0O2O1O00000001O0O101N2N2N2NXkd`0"
+   },
+   "confidence": 0.711
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    894,
+    357,
+    19,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:l\\Yk01So09J2N2O1N2O000000001OO101O0O2N102M3L_lla0"
+   },
+   "confidence": 0.711
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    426,
+    352,
+    18,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:f[P=7on03N2N2N2O0O2O000001O000O101N1O2N3LmlVP1"
+   },
+   "confidence": 0.703
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    849,
+    357,
+    18,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:b^mi08nn03N2N2O0O2O001O00000001N101N2N2N2NoiYc0"
+   },
+   "confidence": 0.703
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    464,
+    353,
+    18,
+    18
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:X_U>4Ro05K3N2O1N101N1000000000O2O0O2N2N2N\\iQo0"
+   },
+   "confidence": 0.699
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1035,
+    355,
+    18,
+    17
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:oRco08on02N2N2N2O001O0000000000O2O1N101N3LbUd="
+   },
+   "confidence": 0.695
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    997,
+    355,
+    18,
+    17
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:^o]n0:mn02N2O1N101O000000000001O0O2O1N2M5KPYi>"
+   },
+   "confidence": 0.676
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    439,
+    461,
+    36,
+    23
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:VU]=13217_n0N_QO3an0M_QO4`n0L`QO4_n0;00000000000000000000000000000000000000000000000C`QO2`n0N`QO2`n0;0C`QO2`n0MaQO3_n0MaQO3`n0L`QO4an0JaQO5X_Yo0"
+   },
+   "confidence": 0.668
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    596,
+    463,
+    37,
+    23
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:k_Vb0241`n04_QO5_n0KaQO5_n0L_QO5an0K_QO5`n0L`QO4`n0L`QO4`n0:00000000000000000000000000000000000000000B`QO4`n0L`QO4`n0L`QO4`n0L`QO4`n0L`QO4`n0L`QO4`n0L`QO4an0JaQO5kn0HTQOOiU_j0"
+   },
+   "confidence": 0.668
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    777,
+    466,
+    37,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:jWgg0823an0N^QO3an0M_QO3an0M_QO3an0M_QO3an0:000000000000000000000000000000000000000000000000000000000C_QO3an0LaQO3Qo0H]^md0"
+   },
+   "confidence": 0.66
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    843,
+    465,
+    36,
+    23
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Yfgi0923_n0MaQO3_n0MaQO3_n0MaQO3_n0MaQO3_n0N`QO2`n0N`QO2`n0N`QO2`n0;0000000000000000000000000000000000000000000B`QO4`n0L`QO4`n0L`QO4an0K`QO4`n0L`QO3an0LaQO3Unnb0"
+   },
+   "confidence": 0.648
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1022,
+    419,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:f^Vo02To04N0O100001N3L\\bZ>"
+   },
+   "confidence": 0.641
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1036,
+    418,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:TTdo04So02N1001O0O2NUlm="
+   },
+   "confidence": 0.641
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    984,
+    421,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:W[Qn03To02N2O000001N3Lje_?"
+   },
+   "confidence": 0.633
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    997,
+    420,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:^Q^n04So02O0O2OO2O1MlnS?"
+   },
+   "confidence": 0.633
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    933,
+    423,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:aa_l04So02N10000001N3L`_Qa0"
+   },
+   "confidence": 0.633
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    919,
+    423,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:RlQl02To03O1N100001O1NPU_a0"
+   },
+   "confidence": 0.633
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1061,
+    417,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Za\\P14So02O1O00O101No^U="
+   },
+   "confidence": 0.633
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    946,
+    422,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:hWll05Ro02O0O1001N2O`he`0"
+   },
+   "confidence": 0.633
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    971,
+    421,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:oddm04So02N101OO2O0O[[m?"
+   },
+   "confidence": 0.629
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1010,
+    420,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:egjn05Ro02O000000O2NdXg>"
+   },
+   "confidence": 0.629
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    958,
+    422,
+    28,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:inWm02To03N2O000000O2Nlab0M^oR?"
+   },
+   "confidence": 0.625
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1074,
+    416,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:aWiP15So01N100001N2Nghh<"
+   },
+   "confidence": 0.621
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    894,
+    424,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:j^Yk03To02N2O000001N2NWbWb0"
+   },
+   "confidence": 0.621
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1048,
+    418,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Skoo04So02O1O00O100OWUb="
+   },
+   "confidence": 0.621
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1086,
+    415,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:anTQ13To03M100000O2OhQ]<"
+   },
+   "confidence": 0.617
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1098,
+    414,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:`e`Q14So02N100001O1MjZQ<"
+   },
+   "confidence": 0.617
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    907,
+    424,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:RUfk03To02N101O00O2O2Lokja0"
+   },
+   "confidence": 0.617
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    537,
+    422,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:_j\\`05So01N100001O1NiUUm0"
+   },
+   "confidence": 0.609
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    617,
+    424,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:bnjb04So02O0O20O0O2NgQgj0"
+   },
+   "confidence": 0.609
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1014,
+    278,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Y`nn02To04N0O1001O0OR`c>"
+   },
+   "confidence": 0.609
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1111,
+    413,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:h[mQ12To03N2O000000O3L[ec;"
+   },
+   "confidence": 0.609
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    502,
+    462,
+    37,
+    24
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:oeZ?733`n0<O1O0000000000000000000000000000000000000000000000001OO101O00000000000B`QO3ZoZm0"
+   },
+   "confidence": 0.609
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    564,
+    423,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:XVWa05So01N100001O1NPjZl0"
+   },
+   "confidence": 0.605
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    927,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:baYl03To03M10000001Nh^Xa0"
+   },
+   "confidence": 0.605
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    487,
+    420,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:mok>4So02O1O000001N\\Pfn0"
+   },
+   "confidence": 0.602
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    512,
+    422,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:W]d?4So02O001OO102MQcmm0"
+   },
+   "confidence": 0.602
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    500,
+    421,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:VfX?4So02O1O0000O3MRZYn0"
+   },
+   "confidence": 0.602
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    916,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:jink04So02N100001O1M`Vca0"
+   },
+   "confidence": 0.602
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1049,
+    276,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:nePP14So02O0O20N101M\\Za="
+   },
+   "confidence": 0.602
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1025,
+    278,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:PXYo03To02N2O0000O2NZhX>"
+   },
+   "confidence": 0.602
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    591,
+    424,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:QbQb05Ro0101O000001N3Lo^_k0"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    778,
+    426,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:lUhg04So02O0O11O001N]jie0"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    829,
+    426,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:doYi03So03O001O00O101N^QWd0"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    791,
+    426,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:SlTh05So01N100001O1NUT]e0"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    868,
+    425,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:ZR`j04So02O1O0000O2NomQc0"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    949,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:RQol03So03O1O0000O2NXob`0"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1005,
+    279,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Pgen05Ro02O0000O10aXm>"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    972,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:i_em04So02O001OO101N``l?"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    983,
+    279,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:aWPn04So02N100001O1Miha?"
+   },
+   "confidence": 0.598
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    644,
+    425,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:[Zec03So03O001O0001N3Lffki0"
+   },
+   "confidence": 0.594
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    524,
+    422,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:WTP`05Ro0101O000002MQlam0"
+   },
+   "confidence": 0.594
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    843,
+    425,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Regi05So01N100001N2NV[jc0"
+   },
+   "confidence": 0.594
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    777,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:SRgg04So02O0O1001O1NVnje0"
+   },
+   "confidence": 0.594
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1125,
+    412,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:UQ[R15Ro02O0000O101MUoV;"
+   },
+   "confidence": 0.594
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    904,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:kRck02To04N0O1001O0O`mna0"
+   },
+   "confidence": 0.594
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    660,
+    464,
+    38,
+    23
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:moTd0143^n04aQO3_n0;000001O00000000000001O0000O10000001O000000000000000000000000000C_QO3bn0L^QO4bn0L_QO3ln0Flg^h0"
+   },
+   "confidence": 0.594
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    437,
+    418,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:\\U[=3To02N2O000001NnjVP1"
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    551,
+    423,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:P`j`05Ro0101O0001N2NX`gl0"
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    604,
+    424,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:YX^b05So01N1010N101NogSk0"
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    450,
+    418,
+    13,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:dkg=3To02O1N11O001OYl4Nl\\_o0"
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    630,
+    424,
+    8,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:kdWc02To04N0O2O01O0O3MV\\Yj0"
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    817,
+    425,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:cXnh05Ro01O2O01O0O2Nfgcd0"
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    751,
+    426,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Tjmf04So02O0O1001O1NUVdf0"
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    738,
+    427,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:mSaf02To04N001O00O101NUmof0"
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1037,
+    278,
+    6,
+    6
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:ondo05Ro010000000OcPn="
+   },
+   "confidence": 0.59
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    411,
+    416,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:jha<3To02N2O01O001N_WPQ1"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    462,
+    419,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:dbS>5Ro02O000001O1Nd]^o0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    740,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:jmbf05Ro02O000001O1M_Rof0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    753,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Rdof05Ro02O000001N3MU\\bf0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    698,
+    426,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:kQZe04So02O1O0000O2O]nWh0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    725,
+    426,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:c]Tf05So01N100001O1Neb]g0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    789,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:SiRh04So02N100001O1MWW_e0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    764,
+    427,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:]`Zg02Uo03M2O000001N2Nd`Vf0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    855,
+    425,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:R\\Sj04So02O1O000001NWd^c0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1138,
+    410,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:\\ggR15Ro0100O1001N2MnXj:"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    938,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:ZYdl02Uo03M2O0000O2Oofm`0"
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1062,
+    275,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:V\\]P13So03O0O11O0O3LTdT="
+   },
+   "confidence": 0.586
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    804,
+    426,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:[bah04To01N2O0000O2Om]Pe0"
+   },
+   "confidence": 0.582
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    765,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:S[[g03To03M10000002MVeVf0"
+   },
+   "confidence": 0.582
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    993,
+    279,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:RPZn02To03O1N100001NYPX?"
+   },
+   "confidence": 0.582
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    893,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:R[Xk05Ro02O000000O3LWeYb0"
+   },
+   "confidence": 0.582
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    577,
+    424,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:blca03So03O001O00O2OgSnk0"
+   },
+   "confidence": 0.578
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    711,
+    426,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Shfe05So01N100001O0OVXkg0"
+   },
+   "confidence": 0.578
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    512,
+    323,
+    35,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:dZd?3hn00\\QO7`n0:O10000000000000000000000000001O00000000000000000001O0000000C^QO3cn0L^QO4cn0K^QO4eYSm0"
+   },
+   "confidence": 0.578
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    672,
+    426,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:\\e`d02To03O1O001OO101Mg[Pi0"
+   },
+   "confidence": 0.574
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    702,
+    281,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Zj]e05Ro0101O00O2OVUUh0"
+   },
+   "confidence": 0.574
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    685,
+    426,
+    7,
+    6
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:c[md04So02O00000001Nfddh0"
+   },
+   "confidence": 0.574
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    727,
+    281,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:bWVf05Ro02O0001O0Oog\\g0"
+   },
+   "confidence": 0.574
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    824,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:knTi03To02N2O0000O2O^Q]d0"
+   },
+   "confidence": 0.574
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    605,
+    324,
+    35,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:^T_b0553`n0O^QO3an0M^QO4bn0L_QO3an0M_QO3`n0O^QO2bn0N^QO2bn0;OO1001O000000000000000000000000000000B_QO5an0K`QO4`n0L_QO5an0K_QO5an0K_QO4bn0:OB`QO4an0K_QO4ln0Nb`Wj0"
+   },
+   "confidence": 0.574
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    658,
+    425,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:joRd04So02O001O00O2O^P_i0"
+   },
+   "confidence": 0.57
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    549,
+    279,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Q]h`04So02O0O11O001NXcil0"
+   },
+   "confidence": 0.57
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    630,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Z`Wc01Uo05M001O0001NP`Zj0"
+   },
+   "confidence": 0.57
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    690,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:ZSRe04So02O001OO101Nol_h0"
+   },
+   "confidence": 0.57
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    665,
+    281,
+    7,
+    6
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:RfYd03To03N00000001NWZXi0"
+   },
+   "confidence": 0.566
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    714,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Zaie04So02O1O000001No^hg0"
+   },
+   "confidence": 0.566
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    678,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Z\\fd04So02O1O0000O3Mnckh0"
+   },
+   "confidence": 0.566
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    882,
+    281,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Zcmj05Ro02O0000O2OV\\eb0"
+   },
+   "confidence": 0.566
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    961,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:RhZm04So02N100000O3MWXW`0"
+   },
+   "confidence": 0.566
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    504,
+    279,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:h^\\?4So02O1O000002M`aUn0"
+   },
+   "confidence": 0.562
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    595,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:bZUb03So03O1O0000O2Nhe\\k0"
+   },
+   "confidence": 0.562
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    525,
+    279,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:PoP`04To01N2O0001O1NXQam0"
+   },
+   "confidence": 0.562
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    813,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:SWjh02Uo03M2O000001NWigd0"
+   },
+   "confidence": 0.562
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1076,
+    274,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:cQkP16Ro00O1001N2Nmmg<"
+   },
+   "confidence": 0.562
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1089,
+    273,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:kgWQ14So02N1000O2NgW[<"
+   },
+   "confidence": 0.562
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    561,
+    279,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:PTTa05So01N11O001N`k^l0"
+   },
+   "confidence": 0.559
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    835,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:bf_i05Ro0101O0000O2NgYRd0"
+   },
+   "confidence": 0.559
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    537,
+    279,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Rf\\`02To04N0O2O01N10XZUm0"
+   },
+   "confidence": 0.555
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    654,
+    280,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Ynnc05Ro02O000001NXQdi0"
+   },
+   "confidence": 0.555
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    493,
+    279,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:PgQ?5Ro02O000001N2NXY`n0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    642,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:ZWcc03To02N2O0001O1Nohni0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    607,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:aQab04So02O1O0000O2OgnPk0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    470,
+    278,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:XX[>3To02N2O01O001NQhVo0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    572,
+    279,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:hk^a05So01N11O000OiSTl0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    515,
+    279,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:`Vg?4So02O1O0001N2Nhijm0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    847,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:b]ki05Ro0101O0000O3Mfbfc0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    837,
+    326,
+    35,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:_fai0545`n0N^QO3an0M^QO5an0900000000000000000000000000000000000000000000000000000O1C^QO4cn0K]QO5dn0I^QO6ln0N^nTc0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    880,
+    425,
+    8,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:[ikj03So03O001O00O102LgWeb0"
+   },
+   "confidence": 0.551
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    937,
+    463,
+    37,
+    24
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:i_cl075JL6bn0?N100000000000000000000O100000000000O10000000000000000B`QO4`n0L`QO4`n0:001A_QO5an0K_QO5bn0J_QO5dn0G^QO8mn0HPQONcUR`0"
+   },
+   "confidence": 0.547
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    458,
+    278,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Xao=3To02N2O0001O1NQ_bo0"
+   },
+   "confidence": 0.543
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    481,
+    278,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:QPf>1Uo04N1N20O0O2OXPln0"
+   },
+   "confidence": 0.543
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    858,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:[UVj02Uo02N2O1O00O1OPk[c0"
+   },
+   "confidence": 0.543
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    662,
+    324,
+    22,
+    23
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:UjVd01in04ZQO6`n0M^QO4bn090000000001N1001O00000O1000000001OO10kalh0"
+   },
+   "confidence": 0.543
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    618,
+    280,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Zikb03So03O1O0000O3MoVfj0"
+   },
+   "confidence": 0.539
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1002,
+    463,
+    36,
+    23
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Pobn0743^n0O_QO4`n0L`QO4`n0:00000000000000000000000000000000000000000000000B`QO4`n0L`QO4an0K`QO4`n0L`QO4`n0L`QO3an0G`QO009jn001O1NefR>"
+   },
+   "confidence": 0.539
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    870,
+    281,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Zlaj04So02O001OO101NoSPc0"
+   },
+   "confidence": 0.531
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    447,
+    278,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:_id=4So02O1O0001N2NiVmo0"
+   },
+   "confidence": 0.527
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    423,
+    277,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:_[m<3To02N2O0001O1NjddP1"
+   },
+   "confidence": 0.523
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1132,
+    267,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:_gaR11To05N0O11O0OUXQ;"
+   },
+   "confidence": 0.52
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    435,
+    278,
+    7,
+    6
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:_RY=3To02O1O000002MimXP1"
+   },
+   "confidence": 0.516
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    931,
+    324,
+    35,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:n_]l0634bn0L^QO5`n0M_QO3an0M^QO4bn09000000O100000000000000000000000000000000000B_QO5an0K_QO5an0K_QO5an0K_QO5an0K_QO5an0K_QO5an0K`QO4an0J`QO5kn0OQUY`0"
+   },
+   "confidence": 0.494
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    418,
+    322,
+    27,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Pah<4gn03[QO4an0:000000000000000000000000000001O00O1000000C_QO3an0M_QO3bn0L^QO3cn0M^QO0YmVP1"
+   },
+   "confidence": 0.492
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    989,
+    323,
+    75,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:]TVn0555^n0N^QO4bn0900000000O100000000000000001O0000000000000000000O6K0O200CYQO0N5Zm2LgQN0nPOOnn0170kPOO\\o00J0K1QQO2ln0NTQO2ln0ORQO4mn0411EGaQO9_n09O00000000000000000000000O1000000001OO100001O00000O;F1H8OmPO0To00Y^Y="
+   },
+   "confidence": 0.492
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    463,
+    322,
+    27,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:[_T>4dn03`QO2`n0N^QO4bn0L^QO4bn0L^QO5an0L^QO4an0:0000000000000000000000000000000000001B^QO3nn0IWPjn0"
+   },
+   "confidence": 0.484
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1151,
+    408,
+    7,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:d]TS12To03N2O0O11N2Mhb]:"
+   },
+   "confidence": 0.465
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    784,
+    326,
+    29,
+    22
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:cnmg08en0N]QO6an0900O10000000000000000000000000000000000000000001O0A_QO6kn0NYbnd0"
+   },
+   "confidence": 0.459
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    397,
+    415,
+    8,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:YST<3To03N0O2O01O1N2Mhm\\Q1"
+   },
+   "confidence": 0.449
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1069,
+    461,
+    38,
+    24
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:W]dP11Ro09ALaQO5_n0LaQO4^n0LaQO5_n0L_QO5an0K`QO4`n0L`QO4_n0MaQO3_n0MaQO3_n0;00000000000O10000000000000000000O100001O00000B_QO5an0K`QO4`n0KaQO4jn003L^Zo;"
+   },
+   "confidence": 0.439
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    359,
+    412,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:fon:2To04N1O0001O00cPcR1"
+   },
+   "confidence": 0.436
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    1198,
+    400,
+    4,
+    8
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:QZbT16Qo02OO10PdR9"
+   },
+   "confidence": 0.434
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    384,
+    414,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:P]g;3To03N0O11O001OXcjQ1"
+   },
+   "confidence": 0.432
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    348,
+    411,
+    6,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:kWd:5So01O001O01NegnR1"
+   },
+   "confidence": 0.406
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    335,
+    409,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:baW:4To01N2O01O002Me^ZS1"
+   },
+   "confidence": 0.391
+  },
+  {
+   "class": "문양",
+   "bbox": [
+    322,
+    407,
+    7,
+    7
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:Xkj94To01N20O001O1NoTgS1"
+   },
+   "confidence": 0.371
+  },
+  {
+   "class": "전각",
+   "bbox": [
+    125,
+    484,
+    154,
+    34
+   ],
+   "mask": {
+    "format": "rle",
+    "data": "1000x1500:[bj31Wo000000O100O2O0O100O100000000O100O1O100O10O010000O101O000O100O10000O1O1O010O100O100O10000O100O1O100O10000O1000000O10000O100O100O100O1O2N1000000O1000000001O001O00001O001O1O001O00001O001O0000001O0000001O001O1O1O0001O0001O0000001O001N100000001O00001O001O001O001O001O01O01O001O001O0O101O00001O00001O1O1O001O0O10UlWU1"
+   },
+   "confidence": 1.0
+  }
+ ],
+ "object_count": 158,
+ "heritage_name": "창덕궁",
+ "modality": "image",
+ "file_path": "CDG_창덕궁/image/CDG_창덕궁/CDG_IMG_001896.jpg",
+ "copyright_type": "공공저작물",
+ "heritage_description": {
+  "text": "창덕궁은 1405년(태종 5)에 창건한 조선왕조의 궁궐이다. 처음에는 법궁인 경복궁에 이어 이궁(離宮, 법궁 외에 별도로 지은 궁궐)으로 창건했지만, 이후 역대 왕들이 주로 창덕궁에 거주하면서 실질적인 법궁의 역할을 하였다. 1592년(선조 25)에 임진왜란으로 경복궁, 창덕궁, 창경궁이 소실되자 제일 먼저 1610년(광해군 2)에 중건되었고, 1867년(고종 4) 경복궁이 중건될 때까지 270여 년 동안 법궁으로 사용되었다. 창경궁과 함께 동궐(東闕)이라 불렀으며, 조선 후기에 들어 옥류천, 규장각, 주합루, 연경당, 낙선재 등의 건물이 조성되면서 창덕궁의 영역은 점차 넓어지게 되었다. 창덕궁은 크게 국왕의 즉위식 등 큰 행사를 치렀던 정전(인정전)과 국왕이 신하들과 정사를 돌보던 편전(선정전), 왕과 왕비의 생활공간인 내전(희정당, 대조전 등), 그리고 휴식공간인 후원(부용지, 애련지 등)으로 나누어진다. 후원은 자연경관을 살려 울창한 숲과 연못, 크고 작은 정자들이 마련되었다. 창덕궁은 경복궁과 다르게 건물이 일직선으로 배치된 인위적인 구조를 따르지 않고 주변 산세 지형과 조화를 이루도록 자연스럽게 건축하여 가장 한국적인 궁궐이라는 평가를 받는다. 왕가의 생활에 편리하면서도 친근감을 주는 창덕궁의 공간 구성은 경희궁이나 경운궁 등 다른 궁궐의 건축에도 영향을 주었다. 비정형적 조형미를 간직한 동아시아의 대표적인 궁궐 건축물로 자연환경과의 완벽한 조화와 배치가 탁월하다는 문화유산적 가치를 인정받아 1997년 12월 6일 유네스코 세계유산에 등재되었다.",
+  "source_org": "국가유산청",
+  "source_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=13&ccbaAsno=0001220000000&ccbaCtcd=11",
+  "license": "공공누리 제1유형(출처표시)",
+  "provider": "국가유산청 국가유산 검색 공개 API"
+ }
+}

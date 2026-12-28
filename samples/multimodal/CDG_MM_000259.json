@@ -1,0 +1,101 @@
+{
+ "data_id": "CDG_MM_000259",
+ "heritage_id": "H-CDG-JUHAMNU",
+ "data_type": "multimodal",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "주합루",
+  "세": "주합루 멀티모달"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>주합루>주합루 멀티모달",
+ "consistency_score": 100,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "주합루",
+ "modality": "",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-11-03T08:01:02Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 100
+ },
+ "title": "주합루 기단·장대석 멀티모달 콘텐츠",
+ "description": "주합루 기단·장대석의 이미지와 텍스트를 연계한 콘텐츠.",
+ "modalities": {
+  "image": {
+   "file_name": "CDG_IMG_008923.tif",
+   "resolution": "6988x4588",
+   "format": "tif",
+   "description": "창덕궁 주합루 권역의 한 건물을 옆면 모서리 쪽 높은 곳에서 바라본 모습으로, 합각지붕 아래 처마의 서까래와 공포에 단청이 칠해져 있고 붉은 기둥 사이로 툇간과 녹색 창호가 보인다. 높은 장대석 기단 윗면에는 전돌이 깔려 있고 오른쪽과 앞쪽에 돌계단이 있으며, 왼쪽에는 벽돌 담장에 붙은 작은 문이 있다.",
+   "data_id": "CDG_IMG_008923"
+  },
+  "text": {
+   "doc_id": "CDG_TXT_000270_C12",
+   "content": "창덕궁 주합루 기단의 높이는 정면 1,430~1,480㎜, 우측면 1,200~1,390㎜, 좌측면 1,280~1,380㎜, 배면 1,200~1,260㎜로 측정되었다. 장대석의 춤은 370~390㎜로, 하부에는 45㎜의 쇠시리가 새겨져 있으며, 갑석의 너비는 150㎜ 내외로, 모서리에는 'ㄱ'자 형태의 모서리석이 사용되었다.",
+   "length": 181,
+   "language": "ko"
+  },
+  "audio": null,
+  "video": null
+ },
+ "linked_image_ids": [
+  "CDG_IMG_008923"
+ ],
+ "linked_text_ids": [
+  "CDG_TXT_000270_C12"
+ ],
+ "linked_audio_ids": [],
+ "linked_video_ids": [],
+ "linked_qa_ids": [],
+ "linked_gen_ids": [],
+ "modality_count": {
+  "image": 1,
+  "text": 1
+ },
+ "spatial_link": {},
+ "integrity_status": "정상",
+ "relations": [
+  {
+   "type": "image-text",
+   "description": "이미지 캡션·태그와 텍스트가 같은 대상을 다룸",
+   "source_id": "CDG_IMG_008923",
+   "target_id": "CDG_TXT_000270_C12",
+   "evidence": {
+    "shared_entities": [
+     "기단",
+     "장대석"
+    ]
+   }
+  }
+ ],
+ "tags": [
+  "주합루",
+  "전각",
+  "문양",
+  "기단",
+  "장대석",
+  "갑석"
+ ],
+ "license": "공공누리 제1유형·AI유형"
+}

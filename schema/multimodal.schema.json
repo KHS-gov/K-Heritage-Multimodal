@@ -1,0 +1,386 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "khs-multimodal.schema.json",
+ "title": "국가유산 멀티모달 AI 학습데이터 v1.0 — 멀티모달 라벨",
+ "type": "object",
+ "properties": {
+  "integrity_status": {
+   "type": "string",
+   "description": "무결성 상태 : 정상(참조 존재·유산 ID 일치)"
+  },
+  "creator": {
+   "type": "string",
+   "description": "저작자·촬영자, 원천에 없으면 빈 값"
+  },
+  "consistency_score": {
+   "type": "integer",
+   "description": "라벨 정합성 점수(0~100), 구조·어휘·교차·사실 점검 종합"
+  },
+  "license": {
+   "type": "string",
+   "description": "라이선스 : 공공누리 제1유형·AI유형"
+  },
+  "tags": {
+   "type": "array",
+   "description": "유산·모달리티 대표 태그"
+  },
+  "dataset_version": {
+   "type": "string",
+   "description": "데이터셋 버전 : v1.0"
+  },
+  "source": {
+   "type": "string",
+   "description": "원본 출처 : 국가유산포털"
+  },
+  "modalities": {
+   "type": "object",
+   "description": "모달리티별 참조 객체 : image·text·video·audio(없으면 null)",
+   "properties": {
+    "text": {
+     "type": [
+      "null",
+      "object"
+     ],
+     "description": "doc_id·content·length·language",
+     "properties": {
+      "content": {
+       "type": "string"
+      },
+      "length": {
+       "type": "integer"
+      },
+      "doc_id": {
+       "type": "string"
+      },
+      "language": {
+       "type": "string"
+      }
+     }
+    },
+    "audio": {
+     "type": "null",
+     "description": "음원(구축하지 않음, null)"
+    },
+    "video": {
+     "type": [
+      "null",
+      "object"
+     ],
+     "description": "data_id·scene_id·file_name·start_time·end_time·duration·resolution·fps·place·description",
+     "properties": {
+      "description": {
+       "type": "string"
+      },
+      "scene_id": {
+       "type": "string"
+      },
+      "end_time": {
+       "type": "string"
+      },
+      "start_time": {
+       "type": "string"
+      },
+      "data_id": {
+       "type": "string"
+      },
+      "resolution": {
+       "type": "string"
+      },
+      "file_name": {
+       "type": "string"
+      },
+      "heritage_basis": {
+       "type": "string"
+      },
+      "duration": {
+       "type": "number"
+      },
+      "place": {
+       "type": "string"
+      },
+      "fps": {
+       "type": "number"
+      }
+     }
+    },
+    "image": {
+     "type": [
+      "null",
+      "object"
+     ],
+     "description": "data_id·file_name·resolution·format·description",
+     "properties": {
+      "format": {
+       "type": "string"
+      },
+      "file_name": {
+       "type": "string"
+      },
+      "description": {
+       "type": "string"
+      },
+      "resolution": {
+       "type": "string"
+      },
+      "data_id": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "linked_video_ids": {
+   "type": "array",
+   "description": "연계 영상 식별자 목록"
+  },
+  "process_stage": {
+   "type": "string",
+   "description": "처리 단계 : labeled(라벨링 완료)"
+  },
+  "description": {
+   "type": "string",
+   "description": "통합 콘텐츠 설명"
+  },
+  "class_code_path": {
+   "type": "string",
+   "description": "분류 4단계를 \">\"로 연결한 표기"
+  },
+  "linked_image_ids": {
+   "type": "array",
+   "description": "연계 이미지 식별자 목록"
+  },
+  "modality_count": {
+   "type": "object",
+   "description": "모달리티별 참조 수",
+   "properties": {
+    "image": {
+     "type": "integer"
+    },
+    "video": {
+     "type": "integer"
+    },
+    "text": {
+     "type": "integer"
+    }
+   }
+  },
+  "data_id": {
+   "type": "string",
+   "description": "데이터 고유 식별자, 라벨 파일명(확장자 제외)과 동일"
+  },
+  "palace": {
+   "type": "string",
+   "description": "대상지 : 경복궁·창덕궁·창경궁·덕수궁·종묘"
+  },
+  "linked_text_ids": {
+   "type": "array",
+   "description": "연계 텍스트 청크 식별자 목록"
+  },
+  "spatial_link": {
+   "type": "object",
+   "description": "공간 연계 정보, 없으면 빈 객체"
+  },
+  "linked_audio_ids": {
+   "type": "array",
+   "description": "연계 음원 식별자 목록(빈 배열)"
+  },
+  "modality": {
+   "type": "string",
+   "description": "원천 파일 종류 : image·video·text(파생 유형은 빈 값)"
+  },
+  "copyright_type": {
+   "type": "string",
+   "description": "rights.copyright_type 과 동일 값(교차 확인용)"
+  },
+  "heritage_id": {
+   "type": "string",
+   "description": "국가유산 통합 식별자(H-{대상지코드}-{영문 명칭}), 유형 간 연계 키"
+  },
+  "data_split": {
+   "type": "string",
+   "description": "분할 세트 : train·validation·test, 폴더 위치와 동일"
+  },
+  "ai_training_allowed": {
+   "type": "boolean",
+   "description": "rights.ai_trainable 과 동일 값(교차 확인용)"
+  },
+  "data_type": {
+   "type": "string",
+   "description": "데이터 유형 : image·video·text·qa·generative·multimodal"
+  },
+  "class_code": {
+   "type": "object",
+   "description": "국가유산 분류 4단계 : 대·중·소·세",
+   "properties": {
+    "중": {
+     "type": "string"
+    },
+    "대": {
+     "type": "string"
+    },
+    "소": {
+     "type": "string"
+    },
+    "세": {
+     "type": "string"
+    }
+   }
+  },
+  "issues": {
+   "type": "array",
+   "description": "미달·예외 사유 목록, 없으면 빈 배열"
+  },
+  "title": {
+   "type": "string",
+   "description": "유산 중심 통합 제목"
+  },
+  "creation_datetime": {
+   "type": "string",
+   "description": "원천 촬영·제작 일시, 원천에 없으면 빈 값"
+  },
+  "consistency_breakdown": {
+   "type": "object",
+   "description": "정합성 점수 축별 내역 : schema·vocab·cross·fact",
+   "properties": {
+    "cross": {
+     "type": "integer"
+    },
+    "schema": {
+     "type": "integer"
+    },
+    "fact": {
+     "type": "integer"
+    },
+    "vocab": {
+     "type": "integer"
+    }
+   }
+  },
+  "linked_gen_ids": {
+   "type": "array",
+   "description": "연계 생성형 식별자 목록"
+  },
+  "relations": {
+   "type": "array",
+   "description": "모달리티 간 관계 목록",
+   "items": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "string",
+      "description": "관계 유형 : image-text·image-video·text-video"
+     },
+     "description": {
+      "type": "string",
+      "description": "관계 설명"
+     },
+     "source_id": {
+      "type": "string",
+      "description": "관계 출발 식별자"
+     },
+     "target_id": {
+      "type": "string",
+      "description": "관계 도착 식별자"
+     },
+     "evidence": {
+      "type": "object",
+      "description": "관계 근거 : shared_objects·shared_entities·heritage_basis",
+      "properties": {
+       "heritage_basis": {
+        "type": "string"
+       },
+       "shared_objects": {
+        "type": "array"
+       },
+       "shared_entities": {
+        "type": "array"
+       }
+      }
+     }
+    }
+   }
+  },
+  "rights": {
+   "type": "object",
+   "description": "권리 정보 객체",
+   "properties": {
+    "nuri_type": {
+     "type": "array",
+     "description": "공공누리 유형 목록 : 제1유형, AI유형"
+    },
+    "disclosure_level": {
+     "type": "string",
+     "description": "개방 수준 : 개방·제한·비공개"
+    },
+    "copyright_type": {
+     "type": "string",
+     "description": "저작권 유형 : 공공저작물"
+    },
+    "ai_trainable": {
+     "type": "boolean",
+     "description": "AI 학습 이용 가능 여부"
+    }
+   }
+  },
+  "label_schema_version": {
+   "type": "string",
+   "description": "라벨 구조 버전 : v1.0"
+  },
+  "heritage_name": {
+   "type": "string",
+   "description": "유산 한글 명칭(이미지 기재, 그 외 유형은 heritage_id 로 연계)"
+  },
+  "linked_qa_ids": {
+   "type": "array",
+   "description": "연계 질의응답 식별자 목록"
+  },
+  "created_at": {
+   "type": "string",
+   "description": "라벨 생성 일시(ISO 8601, UTC)"
+  },
+  "file_path": {
+   "type": "string",
+   "description": "원천 수집 자료 기준 상대 경로(이미지 기재, 그 외 빈 값)"
+  }
+ },
+ "required": [
+  "integrity_status",
+  "creator",
+  "consistency_score",
+  "license",
+  "tags",
+  "dataset_version",
+  "source",
+  "modalities",
+  "linked_video_ids",
+  "process_stage",
+  "description",
+  "class_code_path",
+  "linked_image_ids",
+  "modality_count",
+  "data_id",
+  "palace",
+  "linked_text_ids",
+  "spatial_link",
+  "linked_audio_ids",
+  "modality",
+  "copyright_type",
+  "heritage_id",
+  "data_split",
+  "ai_training_allowed",
+  "data_type",
+  "class_code",
+  "issues",
+  "title",
+  "creation_datetime",
+  "consistency_breakdown",
+  "linked_gen_ids",
+  "relations",
+  "rights",
+  "label_schema_version",
+  "heritage_name",
+  "linked_qa_ids",
+  "created_at",
+  "file_path"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "data_id": "CDG_TXT_000002_C105",
+ "heritage_id": "H-CDG-HUIJEONGDANG",
+ "data_type": "text",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "희정당",
+  "세": "희정당 설명문"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>희정당>희정당 설명문",
+ "consistency_score": 100,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "",
+ "modality": "text",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-18T12:44:52Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 100
+ },
+ "source_doc": "CDG_TXT_000002.hwp",
+ "source_doc_id": "CDG_TXT_000002",
+ "chunk_level": "문단",
+ "content": "동자주두\n\n표 3-18 재주두,동자주두 실측치\n\n도면 3-20 재주두 상세도 사진 3-13 재주두\n\n2)소로(小路)\n\n소로는 장여나 공포재를 받치기 위한 부재로 접시같이 생겼는데 장식적인 미를 더하는 건물일수록 많은 소로를 사용한다. 소로의 종류는 매우 여러 가지인데 모양, 크기, 연결 맞춤재에 따라 나뉘며 모양별로 네모소로, 육모소로, 팔모소로등이 있고 소로밑부재에 따라 화반소로, 소접소로, 창방소로, 포간소로, 행공소로, 장여소로등이있다. 소로의 윗면에 공포재가 끼는 홈을 판 것을 갈이라 하며 이 갈의 수 및 갈의 보강상태에 따라 쌍갈소로, 세갈소로, 옆갈소로, 양통보강소로, ㅅ자양통소로등으로 나뉜다.\n회정당에 쓰이는 것은 세가지 소로가 쓰였으며 화반 및 운공소로, 첨차소로, 장여소로등이 있으며 외부화반 및 운공소로는 네옆갈소로, 첨차소로는 외옆갈소로, 내부화반소로는 양옆갈소로, 장여소로는 양갈소로이다.",
+ "language": "ko",
+ "entities": [
+  {
+   "type": "건축부재",
+   "name": "소로",
+   "start": 58,
+   "end": 60
+  },
+  {
+   "type": "건축부재",
+   "name": "화반소로",
+   "start": 210,
+   "end": 214
+  },
+  {
+   "type": "건축부재",
+   "name": "장여소로",
+   "start": 240,
+   "end": 244
+  },
+  {
+   "type": "건축부재",
+   "name": "운공소로",
+   "start": 373,
+   "end": 377
+  },
+  {
+   "type": "건축부재",
+   "name": "첨차소로",
+   "start": 379,
+   "end": 383
+  },
+  {
+   "type": "건축부재",
+   "name": "네옆갈소로",
+   "start": 409,
+   "end": 414
+  },
+  {
+   "type": "건축부재",
+   "name": "외옆갈소로",
+   "start": 422,
+   "end": 427
+  },
+  {
+   "type": "건축부재",
+   "name": "양옆갈소로",
+   "start": 437,
+   "end": 442
+  },
+  {
+   "type": "건축부재",
+   "name": "양갈소로",
+   "start": 450,
+   "end": 454
+  }
+ ],
+ "entity_relations": [],
+ "topic_class": "건축적 특징",
+ "topic_tags": [
+  "소로",
+  "공포"
+ ],
+ "summaries": {
+  "core": "희정당에는 화반 및 운공소로, 첨차소로, 장여소로 세 가지 소로가 쓰였다.",
+  "short": "소로는 장여나 공포재를 받치는 접시 모양 부재로, 모양·크기·맞춤재에 따라 여러 종류로 나뉜다. 희정당에는 화반 및 운공소로, 첨차소로, 장여소로가 쓰였다.",
+  "detailed": "소로는 장여나 공포재를 받치는 부재로, 장식미를 더하는 건물일수록 많이 쓰이며 모양·소로밑부재·갈의 수에 따라 갈래가 나뉜다. 희정당에는 화반 및 운공소로, 첨차소로, 장여소로가 쓰였다. 외부 화반 및 운공소로는 네옆갈소로, 첨차소로는 외옆갈소로, 내부 화반소로는 양옆갈소로, 장여소로는 양갈소로이다.",
+  "easy": "소로는 장여나 공포 부재를 받쳐 주는 접시처럼 생긴 부재예요. 희정당에는 화반 및 운공소로, 첨차소로, 장여소로가 쓰였어요. 소로마다 홈(갈)을 판 모양이 조금씩 달라요.",
+  "educational": "소로는 장여나 공포재를 받치는 부재이고 갈의 수와 보강 상태에 따라 종류가 나뉜다는 점을 배울 수 있어요. 희정당에는 화반 및 운공소로(네옆갈), 첨차소로(외옆갈), 내부 화반소로(양옆갈), 장여소로(양갈)가 쓰인 점이 기억할 사실이에요."
+ },
+ "keywords": [
+  "소로",
+  "화반소로",
+  "운공소로",
+  "첨차소로",
+  "장여소로"
+ ],
+ "doc_meta": {
+  "parser": "simple_chunker",
+  "source": "CDG_TXT_000002.hwp",
+  "junk_chunks_skipped": 147,
+  "source_doc": "CDG_TXT_000002.hwp",
+  "chunk_id": "C105",
+  "doc_start_char": 54658,
+  "doc_end_char": 55115,
+  "chunk_total": 36
+ },
+ "material_class": "유산지식"
+}

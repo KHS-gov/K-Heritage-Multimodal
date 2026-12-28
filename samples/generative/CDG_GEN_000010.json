@@ -1,0 +1,79 @@
+{
+ "data_id": "CDG_GEN_000010",
+ "heritage_id": "H-CDG-CHANGDEOKGUNG",
+ "data_type": "generative",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "창덕궁",
+  "세": "창덕궁 생성형"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>창덕궁>창덕궁 생성형",
+ "consistency_score": 100,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "",
+ "modality": "",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-10-21T01:08:51Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 100
+ },
+ "sub_type": "text_based",
+ "content_type": "다국어 안내문",
+ "question_type": null,
+ "prompt": "창덕궁 안내문을 한국어와 영어로 작성해 주세요(한국어 100자 + 영어 80단어 내외).",
+ "response": "KO: 창덕궁은 일제강점기의 『조선고적도보』에 수록된 배치도를 통해 1920년대 전후의 전각과 담장의 잔존현황을 확인할 수 있다. 돈화문과 주변의 행각들, 선원전과 그 일대의 숙경재, 주방, 이문원과 대유재, 소유재, 인정전과 선정전 및 행각이 남아 있다. 내전일곽의 건물은 1917년 화재로 소실되었으며, 희정당 동쪽에 성정각, 관물헌만 남아 있다. EN: The layout of Changdeokgung in the Joseon Gojeok Dobo, compiled during the Japanese colonial period, shows the buildings and walls that remained around the 1920s. Donhwamun and the surrounding haenggak, Seonwonjeon and Sukgyeongjae, Jubang, Imunwon, Daeyujae and Soyujae in its vicinity, and Injeongjeon and Seonjeongjeon with their haenggak remain. The inner palace buildings were destroyed in the 1917 fire, leaving only Seongjeonggak and Gwanmulheon east of Huijeongdang.",
+ "choices": null,
+ "answer_key": null,
+ "scoring_rubric": null,
+ "explanation": "",
+ "difficulty": "중",
+ "user_type": "외국인관광객",
+ "language": "ko,en",
+ "source_image_id": null,
+ "source_text_id": [
+  "CDG_TXT_000018_C22"
+ ],
+ "image_caption": null,
+ "generation_model": "Qwen/Qwen3-8B",
+ "prompt_template_version": "v1.0",
+ "factuality_verified": true,
+ "metadata": {
+  "source_type": "원천텍스트",
+  "content_type": "다국어 안내문",
+  "source_context": {
+   "subject": "창덕궁",
+   "names": [
+    "돈화문",
+    "선원전",
+    "숙경재",
+    "이문원",
+    "대유재",
+    "소유재"
+   ]
+  }
+ },
+ "material_class": "유산지식"
+}

@@ -1,0 +1,341 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "khs-text.schema.json",
+ "title": "국가유산 멀티모달 AI 학습데이터 v1.0 — 텍스트 라벨",
+ "type": "object",
+ "properties": {
+  "class_code": {
+   "type": "object",
+   "description": "국가유산 분류 4단계 : 대·중·소·세",
+   "properties": {
+    "소": {
+     "type": "string"
+    },
+    "세": {
+     "type": "string"
+    },
+    "대": {
+     "type": "string"
+    },
+    "중": {
+     "type": "string"
+    }
+   }
+  },
+  "keywords": {
+   "type": "array",
+   "description": "핵심어"
+  },
+  "material_class": {
+   "type": "string",
+   "description": "자료 성격 : 유산지식·수리기록·비본문·사업관리"
+  },
+  "source_doc_id": {
+   "type": "string",
+   "description": "원문 문서 식별자"
+  },
+  "data_id": {
+   "type": "string",
+   "description": "데이터 고유 식별자, 라벨 파일명(확장자 제외)과 동일"
+  },
+  "palace": {
+   "type": "string",
+   "description": "대상지 : 경복궁·창덕궁·창경궁·덕수궁·종묘"
+  },
+  "topic_tags": {
+   "type": "array",
+   "description": "주제 태그"
+  },
+  "source": {
+   "type": "string",
+   "description": "원본 출처 : 국가유산포털"
+  },
+  "doc_meta": {
+   "type": "object",
+   "description": "원문 내 위치 정보 : source_doc·chunk_id·doc_start_char·doc_end_char·chunk_total 등",
+   "properties": {
+    "doc_start_char": {
+     "type": "integer"
+    },
+    "parser": {
+     "type": "string"
+    },
+    "source": {
+     "type": "string"
+    },
+    "chunk_id": {
+     "type": "string"
+    },
+    "chunk_total": {
+     "type": "integer"
+    },
+    "junk_chunks_skipped": {
+     "type": "integer"
+    },
+    "source_doc": {
+     "type": "string"
+    },
+    "doc_end_char": {
+     "type": "integer"
+    }
+   }
+  },
+  "source_doc": {
+   "type": "string",
+   "description": "원문 문서 파일명"
+  },
+  "issues": {
+   "type": "array",
+   "description": "미달·예외 사유 목록, 없으면 빈 배열"
+  },
+  "process_stage": {
+   "type": "string",
+   "description": "처리 단계 : labeled(라벨링 완료)"
+  },
+  "creation_datetime": {
+   "type": "string",
+   "description": "원천 촬영·제작 일시, 원천에 없으면 빈 값"
+  },
+  "content": {
+   "type": "string",
+   "description": "청크 본문(정제 원문)"
+  },
+  "entities": {
+   "type": "array",
+   "description": "개체 목록(유산명·궁궐명·인물·시기 등)",
+   "items": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "string",
+      "description": "개체 유형"
+     },
+     "name": {
+      "type": "string",
+      "description": "개체 표기"
+     },
+     "end": {
+      "type": "integer",
+      "description": "본문 내 끝 문자 위치"
+     },
+     "start": {
+      "type": "integer",
+      "description": "본문 내 시작 문자 위치"
+     }
+    }
+   }
+  },
+  "consistency_breakdown": {
+   "type": "object",
+   "description": "정합성 점수 축별 내역 : schema·vocab·cross·fact",
+   "properties": {
+    "vocab": {
+     "type": "integer"
+    },
+    "schema": {
+     "type": "integer"
+    },
+    "cross": {
+     "type": "integer"
+    },
+    "fact": {
+     "type": "integer"
+    }
+   }
+  },
+  "modality": {
+   "type": "string",
+   "description": "원천 파일 종류 : image·video·text(파생 유형은 빈 값)"
+  },
+  "copyright_type": {
+   "type": "string",
+   "description": "rights.copyright_type 과 동일 값(교차 확인용)"
+  },
+  "summaries": {
+   "type": "object",
+   "description": "5종 요약 객체",
+   "properties": {
+    "easy": {
+     "type": "string",
+     "description": "쉬운 표현 요약"
+    },
+    "short": {
+     "type": "string",
+     "description": "짧은 요약"
+    },
+    "detailed": {
+     "type": "string",
+     "description": "상세 요약"
+    },
+    "core": {
+     "type": "string",
+     "description": "핵심 요약"
+    },
+    "educational": {
+     "type": "string",
+     "description": "교육용 요약"
+    }
+   }
+  },
+  "creator": {
+   "type": "string",
+   "description": "저작자·촬영자, 원천에 없으면 빈 값"
+  },
+  "consistency_score": {
+   "type": "integer",
+   "description": "라벨 정합성 점수(0~100), 구조·어휘·교차·사실 점검 종합"
+  },
+  "class_code_path": {
+   "type": "string",
+   "description": "분류 4단계를 \">\"로 연결한 표기"
+  },
+  "rights": {
+   "type": "object",
+   "description": "권리 정보 객체",
+   "properties": {
+    "disclosure_level": {
+     "type": "string",
+     "description": "개방 수준 : 개방·제한·비공개"
+    },
+    "nuri_type": {
+     "type": "array",
+     "description": "공공누리 유형 목록 : 제1유형, AI유형"
+    },
+    "copyright_type": {
+     "type": "string",
+     "description": "저작권 유형 : 공공저작물"
+    },
+    "ai_trainable": {
+     "type": "boolean",
+     "description": "AI 학습 이용 가능 여부"
+    }
+   }
+  },
+  "topic_class": {
+   "type": "string",
+   "description": "주제 분류(건축적 특징·역사적 배경 등)"
+  },
+  "label_schema_version": {
+   "type": "string",
+   "description": "라벨 구조 버전 : v1.0"
+  },
+  "heritage_id": {
+   "type": "string",
+   "description": "국가유산 통합 식별자(H-{대상지코드}-{영문 명칭}), 유형 간 연계 키"
+  },
+  "data_split": {
+   "type": "string",
+   "description": "분할 세트 : train·validation·test, 폴더 위치와 동일"
+  },
+  "heritage_name": {
+   "type": "string",
+   "description": "유산 한글 명칭(이미지 기재, 그 외 유형은 heritage_id 로 연계)"
+  },
+  "created_at": {
+   "type": "string",
+   "description": "라벨 생성 일시(ISO 8601, UTC)"
+  },
+  "chunk_level": {
+   "type": "string",
+   "description": "청크 단위 : 문단"
+  },
+  "ai_training_allowed": {
+   "type": "boolean",
+   "description": "rights.ai_trainable 과 동일 값(교차 확인용)"
+  },
+  "file_path": {
+   "type": "string",
+   "description": "원천 수집 자료 기준 상대 경로(이미지 기재, 그 외 빈 값)"
+  },
+  "dataset_version": {
+   "type": "string",
+   "description": "데이터셋 버전 : v1.0"
+  },
+  "data_type": {
+   "type": "string",
+   "description": "데이터 유형 : image·video·text·qa·generative·multimodal"
+  },
+  "entity_relations": {
+   "type": "array",
+   "description": "개체 간 관계 목록, 없으면 빈 배열",
+   "items": {
+    "type": "object",
+    "properties": {
+     "subject": {
+      "type": "string",
+      "description": "관계 주어 개체"
+     },
+     "crm": {
+      "type": "string",
+      "description": "CIDOC-CRM 속성 코드, 대응 없으면 빈 값"
+     },
+     "object": {
+      "type": "string",
+      "description": "관계 목적 개체"
+     },
+     "evidence": {
+      "type": "object",
+      "description": "근거 구간 : start·end·text",
+      "properties": {
+       "end": {
+        "type": "integer"
+       },
+       "text": {
+        "type": "string"
+       },
+       "start": {
+        "type": "integer"
+       }
+      }
+     },
+     "predicate": {
+      "type": "string",
+      "description": "관계 술어(위치함·건립됨 등)"
+     }
+    }
+   }
+  },
+  "language": {
+   "type": "string",
+   "description": "언어 코드 : ko"
+  }
+ },
+ "required": [
+  "class_code",
+  "keywords",
+  "material_class",
+  "source_doc_id",
+  "data_id",
+  "palace",
+  "topic_tags",
+  "source",
+  "doc_meta",
+  "source_doc",
+  "issues",
+  "process_stage",
+  "creation_datetime",
+  "content",
+  "entities",
+  "consistency_breakdown",
+  "modality",
+  "copyright_type",
+  "summaries",
+  "creator",
+  "consistency_score",
+  "class_code_path",
+  "rights",
+  "topic_class",
+  "label_schema_version",
+  "heritage_id",
+  "data_split",
+  "heritage_name",
+  "created_at",
+  "chunk_level",
+  "ai_training_allowed",
+  "file_path",
+  "dataset_version",
+  "data_type",
+  "entity_relations",
+  "language"
+ ]
+}

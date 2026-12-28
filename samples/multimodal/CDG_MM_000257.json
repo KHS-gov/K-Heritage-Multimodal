@@ -1,0 +1,101 @@
+{
+ "data_id": "CDG_MM_000257",
+ "heritage_id": "H-CDG-JUHAMNU",
+ "data_type": "multimodal",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "주합루",
+  "세": "주합루 멀티모달"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>주합루>주합루 멀티모달",
+ "consistency_score": 100,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "주합루",
+ "modality": "",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-11-03T08:00:56Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 100
+ },
+ "title": "주합루 퇴칸·공포 멀티모달 콘텐츠",
+ "description": "주합루 퇴칸·공포의 이미지와 텍스트를 연계한 콘텐츠.",
+ "modalities": {
+  "image": {
+   "file_name": "CDG_IMG_009225.jpg",
+   "resolution": "3744x5616",
+   "format": "jpg",
+   "description": "창덕궁 주합루 위층 퇴칸을 한쪽 끝에서 길게 바라본 모습으로, 나무 마루 위로 붉은 기둥과 녹색 창호가 줄지어 서 있고 서까래가 드러난 천장 아래 보와 공포에 단청이 칠해져 있다. 왼쪽 계자난간과 기둥 사이로 바깥 나무가 보이고, 통로 끝으로는 난간과 밝은 바깥이 보인다.",
+   "data_id": "CDG_IMG_009225"
+  },
+  "text": {
+   "doc_id": "CDG_TXT_000270_C06",
+   "content": "『궁궐지』에는 주합루가 총 20칸 이익공이며 기둥 길이 14자 5치, 보칸의 어칸 2칸 각 8자, 전후 퇴칸 7자 5치, 도리칸 3칸 각 10자, 좌우 퇴칸 7자 5치씩으로 기술되어 있다. 동궐도형의 주합루 도면에도 같은 치수가 표기되어 있어, 이 치수를 주칸 거리의 실측값에 대입해 영조척을 구하였다. 도리 방향 어칸 하부 주칸은 평균 3,099.9㎜÷10자=310.0㎜, 퇴칸 하부 주칸은 평균 2,177.1㎜÷7자 5치=290.3㎜이다.",
+   "length": 247,
+   "language": "ko"
+  },
+  "audio": null,
+  "video": null
+ },
+ "linked_image_ids": [
+  "CDG_IMG_009225"
+ ],
+ "linked_text_ids": [
+  "CDG_TXT_000270_C06"
+ ],
+ "linked_audio_ids": [],
+ "linked_video_ids": [],
+ "linked_qa_ids": [],
+ "linked_gen_ids": [],
+ "modality_count": {
+  "image": 1,
+  "text": 1
+ },
+ "spatial_link": {},
+ "integrity_status": "정상",
+ "relations": [
+  {
+   "type": "image-text",
+   "description": "이미지 캡션·태그와 텍스트가 같은 대상을 다룸",
+   "source_id": "CDG_IMG_009225",
+   "target_id": "CDG_TXT_000270_C06",
+   "evidence": {
+    "shared_entities": [
+     "퇴칸",
+     "공포(이익공)"
+    ]
+   }
+  }
+ ],
+ "tags": [
+  "주합루",
+  "문양",
+  "전각",
+  "궁궐지",
+  "동궐도형",
+  "영조척"
+ ],
+ "license": "공공누리 제1유형·AI유형"
+}

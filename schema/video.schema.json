@@ -1,0 +1,356 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "khs-video.schema.json",
+ "title": "국가유산 멀티모달 AI 학습데이터 v1.0 — 영상 라벨",
+ "type": "object",
+ "properties": {
+  "class_code": {
+   "type": "object",
+   "description": "국가유산 분류 4단계 : 대·중·소·세",
+   "properties": {
+    "소": {
+     "type": "string"
+    },
+    "세": {
+     "type": "string"
+    },
+    "대": {
+     "type": "string"
+    },
+    "중": {
+     "type": "string"
+    }
+   }
+  },
+  "data_id": {
+   "type": "string",
+   "description": "데이터 고유 식별자, 라벨 파일명(확장자 제외)과 동일"
+  },
+  "palace": {
+   "type": "string",
+   "description": "대상지 : 경복궁·창덕궁·창경궁·덕수궁·종묘"
+  },
+  "source": {
+   "type": "string",
+   "description": "원본 출처 : 국가유산포털"
+  },
+  "resolution": {
+   "type": "string",
+   "description": "해상도({너비}x{높이})"
+  },
+  "issues": {
+   "type": "array",
+   "description": "미달·예외 사유 목록, 없으면 빈 배열"
+  },
+  "title": {
+   "type": "string",
+   "description": "원천 영상 제목"
+  },
+  "file_format": {
+   "type": "string",
+   "description": "파일 형식 : mp4·avi"
+  },
+  "process_stage": {
+   "type": "string",
+   "description": "처리 단계 : labeled(라벨링 완료)"
+  },
+  "description": {
+   "type": "string",
+   "description": "원천 영상 내용 서술"
+  },
+  "creation_datetime": {
+   "type": "string",
+   "description": "원천 촬영·제작 일시, 원천에 없으면 빈 값"
+  },
+  "consistency_breakdown": {
+   "type": "object",
+   "description": "정합성 점수 축별 내역 : schema·vocab·cross·fact",
+   "properties": {
+    "vocab": {
+     "type": "integer"
+    },
+    "schema": {
+     "type": "integer"
+    },
+    "cross": {
+     "type": "integer"
+    },
+    "fact": {
+     "type": "integer"
+    }
+   }
+  },
+  "duration": {
+   "type": "string",
+   "description": "원천 영상 길이(HH:MM:SS)"
+  },
+  "modality": {
+   "type": "string",
+   "description": "원천 파일 종류 : image·video·text(파생 유형은 빈 값)"
+  },
+  "copyright_type": {
+   "type": "string",
+   "description": "rights.copyright_type 과 동일 값(교차 확인용)"
+  },
+  "creator": {
+   "type": "string",
+   "description": "저작자·촬영자, 원천에 없으면 빈 값"
+  },
+  "consistency_score": {
+   "type": "integer",
+   "description": "라벨 정합성 점수(0~100), 구조·어휘·교차·사실 점검 종합"
+  },
+  "class_code_path": {
+   "type": "string",
+   "description": "분류 4단계를 \">\"로 연결한 표기"
+  },
+  "rights": {
+   "type": "object",
+   "description": "권리 정보 객체",
+   "properties": {
+    "disclosure_level": {
+     "type": "string",
+     "description": "개방 수준 : 개방·제한·비공개"
+    },
+    "nuri_type": {
+     "type": "array",
+     "description": "공공누리 유형 목록 : 제1유형, AI유형"
+    },
+    "copyright_type": {
+     "type": "string",
+     "description": "저작권 유형 : 공공저작물"
+    },
+    "ai_trainable": {
+     "type": "boolean",
+     "description": "AI 학습 이용 가능 여부"
+    }
+   }
+  },
+  "label_schema_version": {
+   "type": "string",
+   "description": "라벨 구조 버전 : v1.0"
+  },
+  "heritage_id": {
+   "type": "string",
+   "description": "국가유산 통합 식별자(H-{대상지코드}-{영문 명칭}), 유형 간 연계 키"
+  },
+  "data_split": {
+   "type": "string",
+   "description": "분할 세트 : train·validation·test, 폴더 위치와 동일"
+  },
+  "heritage_name": {
+   "type": "string",
+   "description": "유산 한글 명칭(이미지 기재, 그 외 유형은 heritage_id 로 연계)"
+  },
+  "created_at": {
+   "type": "string",
+   "description": "라벨 생성 일시(ISO 8601, UTC)"
+  },
+  "file_name": {
+   "type": "string",
+   "description": "원천 영상 파일명(장면이 속한 영상)"
+  },
+  "ai_training_allowed": {
+   "type": "boolean",
+   "description": "rights.ai_trainable 과 동일 값(교차 확인용)"
+  },
+  "file_path": {
+   "type": "string",
+   "description": "원천 수집 자료 기준 상대 경로(이미지 기재, 그 외 빈 값)"
+  },
+  "scenes": {
+   "type": "array",
+   "description": "장면 목록(라벨 1건에 장면 1개)",
+   "items": {
+    "type": "object",
+    "properties": {
+     "subtitle": {
+      "type": "string",
+      "description": "장면 화면 해설 자막(시간순, 줄바꿈 연결), 없으면 빈 값"
+     },
+     "scene_name": {
+      "type": "string",
+      "description": "장면명"
+     },
+     "start_time": {
+      "type": "string",
+      "description": "장면 시작 시각(HH:MM:SS)"
+     },
+     "caption": {
+      "type": "string",
+      "description": "장면 설명(시각·청각 근거)"
+     },
+     "transcript": {
+      "type": "string",
+      "description": "장면 음성 전사, 발화가 없으면 빈 값"
+     },
+     "scene_id": {
+      "type": "string",
+      "description": "장면 식별자({영상ID}-S{2자리}), data_id 와 동일"
+     },
+     "end_time": {
+      "type": "string",
+      "description": "장면 끝 시각(HH:MM:SS)"
+     },
+     "place": {
+      "type": "string",
+      "description": "장면 장소(대상지·유산)"
+     },
+     "keyframe": {
+      "type": "object",
+      "description": "대표 프레임(장면 중간 시점) 객체 라벨",
+      "properties": {
+       "objects": {
+        "type": "array",
+        "description": "대표 프레임 객체 목록, 이미지 objects 와 동일 구조",
+        "items": {
+         "type": "object",
+         "properties": {
+          "bbox": {
+           "type": "array",
+           "description": "경계 상자 [x, y, 너비, 높이](픽셀, 왼쪽 위 기준)"
+          },
+          "mask": {
+           "type": "object",
+           "description": "분할 마스크 객체",
+           "properties": {
+            "format": {
+             "type": "string",
+             "description": "마스크 형식 : rle"
+            },
+            "data": {
+             "type": "string",
+             "description": "\"{높이}x{너비}:{COCO 압축 RLE 문자열}\""
+            }
+           }
+          },
+          "class": {
+           "type": "string",
+           "description": "10대 클래스 명칭"
+          },
+          "confidence": {
+           "type": "number",
+           "description": "검출 신뢰도(0~1), 사람이 추가한 객체는 1.0"
+          },
+          "ocr": {
+           "type": [
+            "null",
+            "object"
+           ],
+           "description": "현판·한자 객체 판독 결과(그 외 클래스는 없음 또는 null)",
+           "properties": {
+            "text": {
+             "type": "string",
+             "description": "유산 명칭 사전으로 교정한 판독 문자열"
+            },
+            "raw_text": {
+             "type": "string",
+             "description": "교정 전 원 판독 문자열"
+            },
+            "confidence": {
+             "type": "number",
+             "description": "판독 신뢰도(검출 신뢰도와 별개)"
+            },
+            "reading": {
+             "type": "string",
+             "description": "한글 독음"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "objects": {
+      "type": "array",
+      "description": "장면에 보이는 10대 클래스 목록"
+     },
+     "keyframe_image_id": {
+      "type": "string",
+      "description": "대표 프레임과 연계한 이미지 식별자, 없으면 빈 값"
+     }
+    }
+   }
+  },
+  "audio_transcript_id": {
+   "type": "string",
+   "description": "연계 음성 전사 식별자, 없으면 빈 값"
+  },
+  "dataset_version": {
+   "type": "string",
+   "description": "데이터셋 버전 : v1.0"
+  },
+  "data_type": {
+   "type": "string",
+   "description": "데이터 유형 : image·video·text·qa·generative·multimodal"
+  },
+  "fps": {
+   "type": "number",
+   "description": "초당 프레임 수"
+  },
+  "subtitle": {
+   "type": "array",
+   "description": "장면 구간의 시간코드 자막 목록 : start·end(원 영상 시간축 HH:MM:SS)·text, 없으면 빈 배열",
+   "items": {
+    "type": "object",
+    "properties": {
+     "start": {
+      "type": "string"
+     },
+     "text": {
+      "type": "string"
+     },
+     "end": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "notes": {
+   "type": "array",
+   "description": "비고 목록"
+  },
+  "language": {
+   "type": "string",
+   "description": "음성 언어 코드, 발화 없음은 und"
+  }
+ },
+ "required": [
+  "class_code",
+  "data_id",
+  "palace",
+  "source",
+  "resolution",
+  "issues",
+  "title",
+  "file_format",
+  "process_stage",
+  "description",
+  "creation_datetime",
+  "consistency_breakdown",
+  "duration",
+  "modality",
+  "copyright_type",
+  "creator",
+  "consistency_score",
+  "class_code_path",
+  "rights",
+  "label_schema_version",
+  "heritage_id",
+  "data_split",
+  "heritage_name",
+  "created_at",
+  "file_name",
+  "ai_training_allowed",
+  "file_path",
+  "scenes",
+  "audio_transcript_id",
+  "dataset_version",
+  "data_type",
+  "fps",
+  "subtitle",
+  "notes",
+  "language"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "data_id": "CDG_MM_000261",
+ "heritage_id": "H-CDG-JUHAMNU",
+ "data_type": "multimodal",
+ "palace": "창덕궁",
+ "process_stage": "labeled",
+ "data_split": "validation",
+ "rights": {
+  "nuri_type": [
+   "제1유형",
+   "AI유형"
+  ],
+  "ai_trainable": true,
+  "copyright_type": "공공저작물",
+  "disclosure_level": "개방"
+ },
+ "ai_training_allowed": true,
+ "class_code": {
+  "대": "건조물",
+  "중": "궁궐건축(창덕궁)",
+  "소": "주합루",
+  "세": "주합루 멀티모달"
+ },
+ "class_code_path": "건조물>궁궐건축(창덕궁)>주합루>주합루 멀티모달",
+ "consistency_score": 100,
+ "dataset_version": "v1.0",
+ "label_schema_version": "v1.0",
+ "source": "국가유산포털",
+ "heritage_name": "주합루",
+ "modality": "",
+ "file_path": "",
+ "copyright_type": "공공저작물",
+ "creator": "",
+ "creation_datetime": "",
+ "created_at": "2026-11-03T08:01:06Z",
+ "issues": [],
+ "consistency_breakdown": {
+  "schema": 100,
+  "vocab": 100,
+  "cross": 100,
+  "fact": 100
+ },
+ "title": "주합루 기둥·초석 멀티모달 콘텐츠",
+ "description": "주합루 기둥·초석의 이미지와 텍스트를 연계한 콘텐츠.",
+ "modalities": {
+  "image": {
+   "file_name": "CDG_IMG_009310.jpg",
+   "resolution": "3744x5616",
+   "format": "jpg",
+   "description": "창덕궁 주합루 정면을 가까이 올려다본 모습으로, 처마 밑에 宙合樓 현판이 걸려 있고 그 아래로 붉은 기둥과 위층 난간, 아래층 녹색 격자 창호가 차례로 보인다. 위층 난간 아래에는 우물 모양 천장이 보이고, 기둥 밑에는 큰 초석과 돌계단이 놓여 있다.",
+   "data_id": "CDG_IMG_009310"
+  },
+  "text": {
+   "doc_id": "CDG_TXT_000270_C17",
+   "content": "초석 상부 레벨은 정면좌측기단 상부 ±0점 기준 +265~324㎜이며 가장 낮은 초석 12에 대해 초석 16이 +59㎜로 가장 높다. 정면과 좌측면 초석이 높고 우측면과 배면이 대체로 낮으며 일정한 규칙이 없어 귀솟음 등을 적용하지 않은 것으로 판단된다. 초석 너비와 기둥 너비의 비례는 1.63~1.86:1이고 상부와 측면 모서리의 접은 면 너비가 15~25㎜가 되도록 모를 크게 접었으며 초석 5와 8은 10㎜, 8㎜로 작다. 주합루와 같은 해에 세워진 서향각의 초석도 같은 형태로 치석되었다. 좌측면 초석은 비교적 양호하고 우측면과 배면 초석에서 풍화가 진행된 곳이 있으며, 일부 초석에는 황변·산화·흑화가 진행되고 우주 초석에서 특히 심하다.",
+   "length": 363,
+   "language": "ko"
+  },
+  "audio": null,
+  "video": null
+ },
+ "linked_image_ids": [
+  "CDG_IMG_009310"
+ ],
+ "linked_text_ids": [
+  "CDG_TXT_000270_C17"
+ ],
+ "linked_audio_ids": [],
+ "linked_video_ids": [],
+ "linked_qa_ids": [],
+ "linked_gen_ids": [],
+ "modality_count": {
+  "image": 1,
+  "text": 1
+ },
+ "spatial_link": {},
+ "integrity_status": "정상",
+ "relations": [
+  {
+   "type": "image-text",
+   "description": "이미지 캡션·태그와 텍스트가 같은 대상을 다룸",
+   "source_id": "CDG_IMG_009310",
+   "target_id": "CDG_TXT_000270_C17",
+   "evidence": {
+    "shared_entities": [
+     "기둥",
+     "초석"
+    ]
+   }
+  }
+ ],
+ "tags": [
+  "주합루",
+  "전각",
+  "현판",
+  "문양",
+  "한자",
+  "초석",
+  "귀솟음",
+  "모접기"
+ ],
+ "license": "공공누리 제1유형·AI유형"
+}
