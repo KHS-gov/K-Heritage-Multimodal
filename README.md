@@ -119,3 +119,7 @@ GPU 메모리 약 10GB에서 실행 가능
 ## English
 
 Loading code, example notebooks, training scripts, and samples for the Korean Heritage Multimodal AI Training Dataset v1.0 (51,218 records on the four royal palaces of Seoul and Jongmyo Shrine). The full dataset is on [Hugging Face](https://huggingface.co/datasets/KHS-gov/K-Heritage-Multimodal) and [Kaggle](https://www.kaggle.com/datasets/khsgov/k-heritage-multimodal). Code is MIT licensed. Data is under KOGL Type 1 and AI Type.
+
+---
+
+※ 데이터는 후속조치 기간 내에 변경될 수 있습니다.
