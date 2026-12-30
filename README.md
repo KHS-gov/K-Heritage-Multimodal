@@ -126,10 +126,10 @@ The dataset has 51,218 records in six types (image, video, text, QA, generative,
 
 | Path | Content |
 |---|---|
-| `khs_dataset.py` | Read labels, open photos, decode masks, look up evidence passages |
+| `khs_dataset.py` | Read labels, open images, decode masks, look up evidence passages |
 | `notebooks/` | Six example notebooks, one per type, with outputs |
 | `train/` | Five training and evaluation scripts |
-| `samples/` | Three sample labels per type, with photos for the image type |
+| `samples/` | Three sample labels per type, with the image files for the image type |
 | `schema/` | JSON Schema of the labels for each type |
 | `field_definitions/` | Field definitions for each type |
 
@@ -201,12 +201,12 @@ for x in r.json()["rows"]:
 
 | Notebook | Content |
 |---|---|
-| [01_image](notebooks/01_image.ipynb) | Explore objects and masks, find similar photos |
+| [01_image](notebooks/01_image.ipynb) | Explore objects and masks, find similar images |
 | [02_video](notebooks/02_video.ipynb) | Scene segments and key frames |
 | [03_text](notebooks/03_text.ipynb) | Entities, relations, document search |
 | [04_qa](notebooks/04_qa.ipynb) | Evidence-based question answering |
 | [05_generative](notebooks/05_generative.ipynb) | Build training data for content texts |
-| [06_multimodal](notebooks/06_multimodal.ipynb) | Link photos and texts |
+| [06_multimodal](notebooks/06_multimodal.ipynb) | Link images and texts |
 
 Set the data path: `export KHS_DATA=/path/to/dataset`
 
@@ -215,7 +215,7 @@ Set the data path: `export KHS_DATA=/path/to/dataset`
 | Script | Task | Metric |
 |---|---|---|
 | [image_segmentation.py](train/image_segmentation.py) | Segment 10 classes of architectural elements and patterns | IoU, mIoU |
-| [image_text_search.py](train/image_text_search.py) | Find scenes and photos by text | Recall@1, 5, 10 |
+| [image_text_search.py](train/image_text_search.py) | Find scenes and images by text | Recall@1, 5, 10 |
 | [text_ner.py](train/text_ner.py) | Recognize 14 entity types such as heritage names, people, and building parts | Precision, recall, F1 |
 | [qa_retriever.py](train/qa_retriever.py) | Find evidence passages by question | Recall@1, 5, 10 |
 | [generative_sft.py](train/generative_sft.py) | Write guide and promotional texts from evidence passages | Test loss, generated examples |
