@@ -2,7 +2,7 @@
 
 국가유산 멀티모달 AI 학습데이터 v1.0의 로딩 코드와 예제입니다.
 
-[Hugging Face](https://huggingface.co/datasets/KHS-gov/K-Heritage-Multimodal) | [Kaggle](https://www.kaggle.com/datasets/khsgov/k-heritage-multimodal) | [GitHub](https://github.com/KHS-gov/K-Heritage-Multimodal)
+[Hugging Face](https://huggingface.co/datasets/KHS-gov/K-Heritage-Multimodal) | [Kaggle](https://www.kaggle.com/datasets/khsgov/k-heritage-multimodal) | [GitHub](https://github.com/KHS-gov/K-Heritage-Multimodal) | [English](#english)
 
 서울 4대궁(경복궁, 창덕궁, 창경궁, 덕수궁)과 종묘의 이미지, 영상, 텍스트, 질의응답, 생성형, 멀티모달 51,218건을 다룹니다.
 
@@ -118,7 +118,119 @@ GPU 메모리 약 10GB에서 실행 가능
 
 ## English
 
-Loading code, example notebooks, training scripts, and samples for the Korean Heritage Multimodal AI Training Dataset v1.0 (51,218 records on the four royal palaces of Seoul and Jongmyo Shrine). The full dataset is on [Hugging Face](https://huggingface.co/datasets/KHS-gov/K-Heritage-Multimodal) and [Kaggle](https://www.kaggle.com/datasets/khsgov/k-heritage-multimodal). Code is MIT licensed. Data is under KOGL Type 1 and AI Type.
+Loading code and examples for the Korean Heritage Multimodal AI Training Dataset v1.0.
+
+The dataset has 51,218 records in six types (image, video, text, QA, generative, and multimodal) on the four royal palaces of Seoul (Gyeongbokgung, Changdeokgung, Changgyeonggung, Deoksugung) and Jongmyo Shrine.
+
+### Contents
+
+| Path | Content |
+|---|---|
+| `khs_dataset.py` | Read labels, open photos, decode masks, look up evidence passages |
+| `notebooks/` | Six example notebooks, one per type, with outputs |
+| `train/` | Five training and evaluation scripts |
+| `samples/` | Three sample labels per type, with photos for the image type |
+| `schema/` | JSON Schema of the labels for each type |
+| `field_definitions/` | Field definitions for each type |
+
+### Download the data
+
+| Site | Content | Size |
+|---|---|---:|
+| [Hugging Face](https://huggingface.co/datasets/KHS-gov/K-Heritage-Multimodal) | Full dataset, with the option to download only the folders you need | 826GB |
+| [Kaggle](https://www.kaggle.com/datasets/khsgov/k-heritage-multimodal) | Full dataset in six parts | 828GB |
+| [GitHub](https://github.com/KHS-gov/K-Heritage-Multimodal) (this page) | Loading code, example notebooks, training scripts, samples | 7MB |
+
+From Hugging Face
+
+```python
+from huggingface_hub import snapshot_download
+
+# Remove the allow_patterns line to download everything
+snapshot_download("KHS-gov/K-Heritage-Multimodal", repo_type="dataset", local_dir="./data",
+                  allow_patterns=["labels/*", "metadata/*"])
+```
+
+From Kaggle
+
+```python
+import kagglehub
+
+path = kagglehub.dataset_download("khsgov/k-heritage-multimodal")
+```
+
+### Getting started
+
+```bash
+git clone https://github.com/KHS-gov/K-Heritage-Multimodal.git
+cd K-Heritage-Multimodal
+pip install -r requirements.txt
+```
+
+Run with the included samples
+
+```python
+from khs_dataset import KHSDataset, decode_mask
+
+ds = KHSDataset("samples")
+label = next(ds.labels("image"))
+image = ds.open_image(label)
+mask = decode_mask(label["objects"][0]["mask"])
+```
+
+Look up the evidence passage of a QA item after downloading the full dataset
+
+```python
+ds = KHSDataset("/path/to/dataset")
+for label in ds.labels("qa", split="test"):
+    passage = ds.get(label["evidence"][0]["doc_id"])
+```
+
+Query without downloading
+
+```python
+import requests
+
+r = requests.get("https://datasets-server.huggingface.co/rows", params=dict(
+    dataset="KHS-gov/K-Heritage-Multimodal", config="qa", split="test", offset=0, length=10))
+for x in r.json()["rows"]:
+    print(x["row"]["question"], x["row"]["answer"])
+```
+
+### Example notebooks
+
+| Notebook | Content |
+|---|---|
+| [01_image](notebooks/01_image.ipynb) | Explore objects and masks, find similar photos |
+| [02_video](notebooks/02_video.ipynb) | Scene segments and key frames |
+| [03_text](notebooks/03_text.ipynb) | Entities, relations, document search |
+| [04_qa](notebooks/04_qa.ipynb) | Evidence-based question answering |
+| [05_generative](notebooks/05_generative.ipynb) | Build training data for content texts |
+| [06_multimodal](notebooks/06_multimodal.ipynb) | Link photos and texts |
+
+Set the data path: `export KHS_DATA=/path/to/dataset`
+
+### Training scripts
+
+| Script | Task | Metric |
+|---|---|---|
+| [image_segmentation.py](train/image_segmentation.py) | Segment 10 classes of architectural elements and patterns | IoU, mIoU |
+| [image_text_search.py](train/image_text_search.py) | Find scenes and photos by text | Recall@1, 5, 10 |
+| [text_ner.py](train/text_ner.py) | Recognize 14 entity types such as heritage names, people, and building parts | Precision, recall, F1 |
+| [qa_retriever.py](train/qa_retriever.py) | Find evidence passages by question | Recall@1, 5, 10 |
+| [generative_sft.py](train/generative_sft.py) | Write guide and promotional texts from evidence passages | Test loss, generated examples |
+
+```bash
+python train/qa_retriever.py --data /path/to/dataset --epochs 1
+```
+
+Runs on a GPU with about 10 GB of memory.
+
+### License
+
+- Code: MIT, [LICENSE](LICENSE)
+- Data (samples, schemas, field definitions): KOGL Type 1 and AI Type, [DATA_LICENSE.md](DATA_LICENSE.md)
+- Attribution: This work uses the 'Korean Heritage Multimodal AI Training Dataset', created in 2026 and released by the Korea Heritage Service under KOGL Type 1, and can be downloaded free of charge from the Korea Heritage Portal.
 
 ---
 
